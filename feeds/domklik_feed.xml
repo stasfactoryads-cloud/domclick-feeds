@@ -4442,7 +4442,7 @@
           <flat>
             <flat_id>415254</flat_id>
             <apartment>126</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>0</room>
@@ -4618,7 +4618,7 @@
           <flat>
             <flat_id>415320</flat_id>
             <apartment>192</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>0</room>
@@ -17572,7 +17572,7 @@
           <flat>
             <flat_id>374545</flat_id>
             <apartment>461</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>1</room>
@@ -19376,7 +19376,7 @@
           <flat>
             <flat_id>374593</flat_id>
             <apartment>509</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>2</room>
@@ -22293,7 +22293,7 @@
           <flat>
             <flat_id>374659</flat_id>
             <apartment>575</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>7</floor>
             <room>1</room>
@@ -22447,7 +22447,7 @@
           <flat>
             <flat_id>374673</flat_id>
             <apartment>589</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>1</room>
@@ -25573,7 +25573,7 @@
           <flat>
             <flat_id>401868</flat_id>
             <apartment>306</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>2</room>
@@ -25595,7 +25595,7 @@
           <flat>
             <flat_id>401891</flat_id>
             <apartment>329</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>2</room>
@@ -28676,7 +28676,7 @@
           <flat>
             <flat_id>401720</flat_id>
             <apartment>158</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -28914,28 +28914,6 @@
             <area>89.34</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 89.34 кв.м, этаж 5 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401611</flat_id>
-            <apartment>49</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>8</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-8ba98875bcae84d1.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>41459343</price>
-            <discounts>
-              <discount>
-                <value>20.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>89.34</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 89.34 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401738</flat_id>
@@ -30435,7 +30413,7 @@
           <flat>
             <flat_id>394954</flat_id>
             <apartment>65</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>2</room>
@@ -31721,7 +31699,7 @@
           <flat>
             <flat_id>395184</flat_id>
             <apartment>114</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>0</room>
@@ -31742,7 +31720,7 @@
           <flat>
             <flat_id>395193</flat_id>
             <apartment>123</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -36595,7 +36573,7 @@
           <flat>
             <flat_id>487738</flat_id>
             <apartment>54</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>1</room>
@@ -40040,7 +40018,7 @@
           <flat>
             <flat_id>146310</flat_id>
             <apartment>229</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -41466,7 +41444,7 @@
           <flat>
             <flat_id>398247</flat_id>
             <apartment>447</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -45538,7 +45516,7 @@
           <flat>
             <flat_id>425480</flat_id>
             <apartment>11</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>1</room>
@@ -45559,7 +45537,7 @@
           <flat>
             <flat_id>425487</flat_id>
             <apartment>18</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -50625,7 +50603,7 @@
           <flat>
             <flat_id>336297</flat_id>
             <apartment>428</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -51212,7 +51190,7 @@
           <flat>
             <flat_id>100259</flat_id>
             <apartment>343</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>0</room>
@@ -51254,7 +51232,7 @@
           <flat>
             <flat_id>100821</flat_id>
             <apartment>1045</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>10</floor>
             <room>0</room>
@@ -52369,7 +52347,7 @@
           <flat>
             <flat_id>86000</flat_id>
             <apartment>73</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>2</room>
@@ -52413,22 +52391,6 @@
             <area>87.3</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 87.3 кв.м, этаж 2 из 9. ЖК «BAKUNINA 33, клубный дом» от ГК «ПСК». Рядом метро Площадь Александра Невского, 12 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>86015</flat_id>
-            <apartment>78</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>7</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-4259258a9642e3c4.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>46342000</price>
-            <area>79.9</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 79.9 кв.м, этаж 7 из 9. ЖК «BAKUNINA 33, клубный дом» от ГК «ПСК». Рядом метро Площадь Александра Невского, 12 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>85950</flat_id>
@@ -52879,7 +52841,7 @@
           <flat>
             <flat_id>87543</flat_id>
             <apartment>226</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>1</room>
