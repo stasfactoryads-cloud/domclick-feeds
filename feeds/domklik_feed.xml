@@ -1018,7 +1018,7 @@
           <flat>
             <flat_id>451330</flat_id>
             <apartment>350</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>11</floor>
             <room>1</room>
@@ -3309,7 +3309,7 @@
           <flat>
             <flat_id>451150</flat_id>
             <apartment>170</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -5577,7 +5577,7 @@
           <flat>
             <flat_id>415379</flat_id>
             <apartment>41</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>0</room>
@@ -6347,7 +6347,7 @@
           <flat>
             <flat_id>415453</flat_id>
             <apartment>115</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>12</floor>
             <room>2</room>
@@ -7612,27 +7612,6 @@
             <description>1-комнатная квартира, 41.77 кв.м, этаж 9 из 25. ЖК «Сезоны» от ГК «ПСК». Рядом метро Проспект Просвещения, 15 мин на машине.</description>
           </flat>
           <flat>
-            <flat_id>415708</flat_id>
-            <apartment>123</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>13</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-abf59038c5e5257b.jpg</plan>
-            </plans>
-            <price>14808904</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>41.66</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 41.66 кв.м, этаж 13 из 25. ЖК «Сезоны» от ГК «ПСК». Рядом метро Проспект Просвещения, 15 мин на машине.</description>
-          </flat>
-          <flat>
             <flat_id>415803</flat_id>
             <apartment>218</apartment>
             <booking>0</booking>
@@ -8013,7 +7992,7 @@
           <flat>
             <flat_id>415601</flat_id>
             <apartment>16</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>2</room>
@@ -8887,7 +8866,7 @@
           <flat>
             <flat_id>415842</flat_id>
             <apartment>10</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>0</room>
@@ -11247,7 +11226,7 @@
           <flat>
             <flat_id>432155</flat_id>
             <apartment>342</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -11335,7 +11314,7 @@
           <flat>
             <flat_id>432156</flat_id>
             <apartment>343</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>2</room>
@@ -12215,7 +12194,7 @@
           <flat>
             <flat_id>431913</flat_id>
             <apartment>106</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>3</room>
@@ -18455,7 +18434,7 @@
           <flat>
             <flat_id>374560</flat_id>
             <apartment>476</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>1</room>
@@ -21174,7 +21153,7 @@
           <flat>
             <flat_id>374710</flat_id>
             <apartment>626</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>1</room>
@@ -25224,7 +25203,7 @@
           <flat>
             <flat_id>401863</flat_id>
             <apartment>301</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -25818,7 +25797,7 @@
           <flat>
             <flat_id>401828</flat_id>
             <apartment>266</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>3</room>
@@ -25906,7 +25885,7 @@
           <flat>
             <flat_id>401964</flat_id>
             <apartment>402</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>11</floor>
             <room>2</room>
@@ -27049,6 +27028,28 @@
             <description>1-комнатная квартира, 39.51 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
+            <flat_id>401765</flat_id>
+            <apartment>203</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>12</floor>
+            <room>1</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-abd5dd076c3b08f4.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>22468011</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>40.93</area>
+            <housing_type>0</housing_type>
+            <description>1-комнатная квартира, 40.93 кв.м, этаж 12 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
             <flat_id>401679</flat_id>
             <apartment>117</apartment>
             <booking>0</booking>
@@ -27161,7 +27162,7 @@
           <flat>
             <flat_id>401715</flat_id>
             <apartment>153</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>1</room>
@@ -27183,7 +27184,7 @@
           <flat>
             <flat_id>401722</flat_id>
             <apartment>160</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -27271,7 +27272,7 @@
           <flat>
             <flat_id>401672</flat_id>
             <apartment>110</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>1</room>
@@ -29401,6 +29402,27 @@
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 45.8 кв.м, этаж 1 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
+          <flat>
+            <flat_id>139632</flat_id>
+            <apartment>182</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>4</floor>
+            <room>3</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-229716cd078b9f1f.jpg</plan>
+            </plans>
+            <price>23144445</price>
+            <discounts>
+              <discount>
+                <value>10.5</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>77.0</area>
+            <housing_type>0</housing_type>
+            <description>3-комнатная квартира, 77.0 кв.м, этаж 4 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
+          </flat>
         </flats>
       </building>
       <building>
@@ -30044,7 +30066,7 @@
           <flat>
             <flat_id>394970</flat_id>
             <apartment>81</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -30519,7 +30541,7 @@
           <flat>
             <flat_id>395019</flat_id>
             <apartment>34</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>1</room>
@@ -31454,27 +31476,6 @@
             <description>Студия, 26.39 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
-            <flat_id>395178</flat_id>
-            <apartment>108</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-c064771e9764845d.jpg</plan>
-            </plans>
-            <price>10196823</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>33.4</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 33.4 кв.м, этаж 2 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
             <flat_id>395187</flat_id>
             <apartment>117</apartment>
             <booking>0</booking>
@@ -32099,7 +32100,7 @@
           <flat>
             <flat_id>395208</flat_id>
             <apartment>2</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>1</floor>
             <room>2</room>
@@ -32196,7 +32197,7 @@
           <flat>
             <flat_id>395344</flat_id>
             <apartment>84</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>0</room>
@@ -34110,27 +34111,6 @@
             <description>1-комнатная квартира, 29.28 кв.м, этаж 2 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
-            <flat_id>487542</flat_id>
-            <apartment>29</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>3</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-aeee7e66de385168.jpg</plan>
-            </plans>
-            <price>9110514</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>29.25</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 29.25 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
             <flat_id>487554</flat_id>
             <apartment>41</apartment>
             <booking>0</booking>
@@ -35280,7 +35260,7 @@
           <flat>
             <flat_id>487720</flat_id>
             <apartment>36</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -35910,7 +35890,7 @@
           <flat>
             <flat_id>487771</flat_id>
             <apartment>87</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>0</room>
@@ -36057,7 +36037,7 @@
           <flat>
             <flat_id>487743</flat_id>
             <apartment>59</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>1</room>
@@ -36078,7 +36058,7 @@
           <flat>
             <flat_id>487742</flat_id>
             <apartment>58</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>1</room>
@@ -36183,7 +36163,7 @@
           <flat>
             <flat_id>487768</flat_id>
             <apartment>84</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>1</room>
@@ -39455,27 +39435,6 @@
             <area>64.2</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 64.2 кв.м, этаж 2 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>146489</flat_id>
-            <apartment>408</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>4</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-9c85b8eb320a8f38.jpg</plan>
-            </plans>
-            <price>31087941</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>60.3</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 60.3 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>146421</flat_id>
@@ -42814,7 +42773,7 @@
           <flat>
             <flat_id>398580</flat_id>
             <apartment>780</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -44538,7 +44497,7 @@
           <flat>
             <flat_id>398213</flat_id>
             <apartment>413</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>11</floor>
             <room>2</room>
@@ -47493,7 +47452,7 @@
           <flat>
             <flat_id>338935</flat_id>
             <apartment>14</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -47515,7 +47474,7 @@
           <flat>
             <flat_id>339015</flat_id>
             <apartment>94</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>13</floor>
             <room>2</room>
@@ -48403,6 +48362,27 @@
             <description>Студия, 25.1 кв.м, этаж 4 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
           </flat>
           <flat>
+            <flat_id>336630</flat_id>
+            <apartment>941</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>9</floor>
+            <room>0</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-6c6cf48ed5ae692d.jpg</plan>
+            </plans>
+            <price>6562497</price>
+            <discounts>
+              <discount>
+                <value>10.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>24.5</area>
+            <housing_type>1</housing_type>
+            <description>Студия, 24.5 кв.м, этаж 9 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
+          </flat>
+          <flat>
             <flat_id>336338</flat_id>
             <apartment>505</apartment>
             <booking>1</booking>
@@ -48741,7 +48721,7 @@
           <flat>
             <flat_id>336403</flat_id>
             <apartment>606</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>0</room>
@@ -49686,7 +49666,7 @@
           <flat>
             <flat_id>336229</flat_id>
             <apartment>324</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>0</room>
@@ -50447,7 +50427,7 @@
           <flat>
             <flat_id>101050</flat_id>
             <apartment>1334</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>13</floor>
             <room>0</room>
@@ -50630,7 +50610,7 @@
           <flat>
             <flat_id>100821</flat_id>
             <apartment>1045</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>10</floor>
             <room>0</room>
@@ -50693,7 +50673,7 @@
           <flat>
             <flat_id>100569</flat_id>
             <apartment>733</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>7</floor>
             <room>0</room>
@@ -50924,7 +50904,7 @@
           <flat>
             <flat_id>100839</flat_id>
             <apartment>1063</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>10</floor>
             <room>0</room>
@@ -51071,7 +51051,7 @@
           <flat>
             <flat_id>100736</flat_id>
             <apartment>940</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>0</room>
@@ -51644,7 +51624,7 @@
           <flat>
             <flat_id>85990</flat_id>
             <apartment>28</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>2</room>
@@ -52218,7 +52198,7 @@
           <flat>
             <flat_id>87543</flat_id>
             <apartment>226</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>1</room>
