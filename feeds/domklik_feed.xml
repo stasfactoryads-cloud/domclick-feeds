@@ -910,7 +910,7 @@
           <flat>
             <flat_id>451186</flat_id>
             <apartment>206</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>1</room>
@@ -7506,27 +7506,6 @@
             <description>1-комнатная квартира, 41.81 кв.м, этаж 14 из 25. ЖК «Сезоны» от ГК «ПСК». Рядом метро Проспект Просвещения, 15 мин на машине.</description>
           </flat>
           <flat>
-            <flat_id>415628</flat_id>
-            <apartment>43</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>5</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-abf59038c5e5257b.jpg</plan>
-            </plans>
-            <price>14509932</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>41.66</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 41.66 кв.м, этаж 5 из 25. ЖК «Сезоны» от ГК «ПСК». Рядом метро Проспект Просвещения, 15 мин на машине.</description>
-          </flat>
-          <flat>
             <flat_id>415638</flat_id>
             <apartment>53</apartment>
             <booking>0</booking>
@@ -8285,7 +8264,7 @@
           <flat>
             <flat_id>415587</flat_id>
             <apartment>2</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>1</floor>
             <room>3</room>
@@ -9789,7 +9768,7 @@
           <flat>
             <flat_id>416035</flat_id>
             <apartment>203</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -13885,7 +13864,7 @@
           <flat>
             <flat_id>373787</flat_id>
             <apartment>38</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -24431,28 +24410,6 @@
             <description>1-комнатная квартира, 39.96 кв.м, этаж 3 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>401866</flat_id>
-            <apartment>304</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>5</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-b1d4782f33ea44de.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>22375102</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>39.96</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 39.96 кв.м, этаж 5 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
             <flat_id>401880</flat_id>
             <apartment>318</apartment>
             <booking>0</booking>
@@ -24939,7 +24896,7 @@
           <flat>
             <flat_id>401931</flat_id>
             <apartment>369</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -25027,7 +24984,7 @@
           <flat>
             <flat_id>401946</flat_id>
             <apartment>384</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>7</floor>
             <room>2</room>
@@ -25071,7 +25028,7 @@
           <flat>
             <flat_id>401951</flat_id>
             <apartment>389</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>2</room>
@@ -25245,28 +25202,6 @@
             <description>2-комнатная квартира, 62.4 кв.м, этаж 5 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>401891</flat_id>
-            <apartment>329</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>8</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-b46a59c53148145d.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>35418503</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>60.85</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 60.85 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
             <flat_id>401796</flat_id>
             <apartment>234</apartment>
             <booking>0</booking>
@@ -25423,7 +25358,7 @@
           <flat>
             <flat_id>401928</flat_id>
             <apartment>366</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -25511,7 +25446,7 @@
           <flat>
             <flat_id>401804</flat_id>
             <apartment>242</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>3</room>
@@ -25577,7 +25512,7 @@
           <flat>
             <flat_id>401808</flat_id>
             <apartment>246</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -25709,7 +25644,7 @@
           <flat>
             <flat_id>401948</flat_id>
             <apartment>386</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>2</room>
@@ -27666,28 +27601,6 @@
             <description>2-комнатная квартира, 62.9 кв.м, этаж 5 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>401636</flat_id>
-            <apartment>74</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>12</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-fa835c8b74d8d6a4.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>31175813</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>45.53</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 45.53 кв.м, этаж 12 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
             <flat_id>401676</flat_id>
             <apartment>114</apartment>
             <booking>0</booking>
@@ -28104,28 +28017,6 @@
             <area>73.88</area>
             <housing_type>0</housing_type>
             <description>3-комнатная квартира, 73.88 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401637</flat_id>
-            <apartment>75</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>12</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-7c7a35198b8169c9.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>33408204</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>62.79</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 62.79 кв.м, этаж 12 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401707</flat_id>
@@ -29033,7 +28924,7 @@
           <flat>
             <flat_id>401791</flat_id>
             <apartment>229</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>3</room>
@@ -31645,7 +31536,7 @@
           <flat>
             <flat_id>395194</flat_id>
             <apartment>124</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -32036,7 +31927,7 @@
           <flat>
             <flat_id>395250</flat_id>
             <apartment>44</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>2</room>
@@ -32078,7 +31969,7 @@
           <flat>
             <flat_id>395208</flat_id>
             <apartment>2</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>1</floor>
             <room>2</room>
@@ -33511,7 +33402,7 @@
           <flat>
             <flat_id>395421</flat_id>
             <apartment>74</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>1</room>
@@ -33889,7 +33780,7 @@
           <flat>
             <flat_id>395370</flat_id>
             <apartment>23</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>3</room>
@@ -34070,7 +33961,7 @@
           <flat>
             <flat_id>487530</flat_id>
             <apartment>17</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>1</room>
@@ -35868,7 +35759,7 @@
           <flat>
             <flat_id>487771</flat_id>
             <apartment>87</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>0</room>
@@ -36015,7 +35906,7 @@
           <flat>
             <flat_id>487743</flat_id>
             <apartment>59</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>1</room>
@@ -37885,7 +37776,7 @@
           <flat>
             <flat_id>145942</flat_id>
             <apartment>77</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>3</room>
@@ -39228,7 +39119,7 @@
           <flat>
             <flat_id>146485</flat_id>
             <apartment>404</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -39539,27 +39430,6 @@
             <area>60.5</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 60.5 кв.м, этаж 13 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>146375</flat_id>
-            <apartment>294</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>4</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-4d5b310d5923ec90.jpg</plan>
-            </plans>
-            <price>32017532</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>64.5</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 64.5 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>146477</flat_id>
@@ -47004,28 +46874,6 @@
             <description>3-комнатная квартира, 77.14 кв.м, этаж 8 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>425590</flat_id>
-            <apartment>44</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>8</floor>
-            <room>3</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-5e27dd4c7b036ded.jpg</plan>
-            </plans>
-            <renovation>предчистовая</renovation>
-            <price>34110480</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>77.69</area>
-            <housing_type>0</housing_type>
-            <description>3-комнатная квартира, 77.69 кв.м, этаж 8 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
-          </flat>
-          <flat>
             <flat_id>425597</flat_id>
             <apartment>51</apartment>
             <booking>0</booking>
@@ -47982,7 +47830,7 @@
           <flat>
             <flat_id>336638</flat_id>
             <apartment>949</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>0</room>
@@ -48012,7 +47860,7 @@
           <flat>
             <flat_id>336414</flat_id>
             <apartment>617</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>0</room>
@@ -48195,7 +48043,7 @@
           <flat>
             <flat_id>336855</flat_id>
             <apartment>1320</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>13</floor>
             <room>0</room>
@@ -48699,7 +48547,7 @@
           <flat>
             <flat_id>336403</flat_id>
             <apartment>606</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>0</room>
@@ -49896,7 +49744,7 @@
           <flat>
             <flat_id>336297</flat_id>
             <apartment>428</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -51730,7 +51578,7 @@
           <flat>
             <flat_id>85950</flat_id>
             <apartment>55</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>3</room>
