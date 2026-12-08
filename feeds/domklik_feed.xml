@@ -88,7 +88,7 @@
           <flat>
             <flat_id>451252</flat_id>
             <apartment>272</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -7613,7 +7613,7 @@
           <flat>
             <flat_id>415728</flat_id>
             <apartment>143</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>15</floor>
             <room>1</room>
@@ -9264,7 +9264,7 @@
           <flat>
             <flat_id>416040</flat_id>
             <apartment>208</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -13537,7 +13537,7 @@
           <flat>
             <flat_id>432024</flat_id>
             <apartment>217</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>4</room>
@@ -13559,7 +13559,7 @@
           <flat>
             <flat_id>432023</flat_id>
             <apartment>216</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>5</room>
@@ -14062,7 +14062,7 @@
           <flat>
             <flat_id>373761</flat_id>
             <apartment>12</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>2</room>
@@ -18149,7 +18149,7 @@
           <flat>
             <flat_id>374427</flat_id>
             <apartment>343</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>11</floor>
             <room>1</room>
@@ -20406,7 +20406,7 @@
           <flat>
             <flat_id>374832</flat_id>
             <apartment>748</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>7</floor>
             <room>0</room>
@@ -23794,7 +23794,7 @@
           <flat>
             <flat_id>374796</flat_id>
             <apartment>712</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>3</room>
@@ -25182,7 +25182,7 @@
           <flat>
             <flat_id>401868</flat_id>
             <apartment>306</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>2</room>
@@ -26877,7 +26877,7 @@
           <flat>
             <flat_id>401758</flat_id>
             <apartment>196</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>11</floor>
             <room>1</room>
@@ -26939,28 +26939,6 @@
             <area>39.51</area>
             <housing_type>0</housing_type>
             <description>1-комнатная квартира, 39.51 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401765</flat_id>
-            <apartment>203</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>12</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-abd5dd076c3b08f4.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>22468011</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>40.93</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 40.93 кв.м, этаж 12 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401679</flat_id>
@@ -27075,7 +27053,7 @@
           <flat>
             <flat_id>401715</flat_id>
             <apartment>153</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>1</room>
@@ -29211,7 +29189,7 @@
           <flat>
             <flat_id>139582</flat_id>
             <apartment>132</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>1</room>
@@ -35150,7 +35128,7 @@
           <flat>
             <flat_id>487782</flat_id>
             <apartment>98</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -39054,7 +39032,7 @@
           <flat>
             <flat_id>146104</flat_id>
             <apartment>23</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>2</room>
@@ -40247,7 +40225,7 @@
           <flat>
             <flat_id>398591</flat_id>
             <apartment>791</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>0</room>
@@ -44742,7 +44720,7 @@
           <flat>
             <flat_id>425514</flat_id>
             <apartment>45</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>1</room>
@@ -44805,7 +44783,7 @@
           <flat>
             <flat_id>425487</flat_id>
             <apartment>18</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -49238,27 +49216,6 @@
             <description>Студия, 25.5 кв.м, этаж 12 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>336462</flat_id>
-            <apartment>701</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>7</floor>
-            <room>0</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-8feaa410a4fe1810.jpg</plan>
-            </plans>
-            <price>6733724</price>
-            <discounts>
-              <discount>
-                <value>10.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>25.8</area>
-            <housing_type>1</housing_type>
-            <description>Студия, 25.8 кв.м, этаж 7 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
-          </flat>
-          <flat>
             <flat_id>336174</flat_id>
             <apartment>225</apartment>
             <booking>0</booking>
@@ -50143,7 +50100,7 @@
           <flat>
             <flat_id>336391</flat_id>
             <apartment>558</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>2</room>
@@ -51530,7 +51487,7 @@
           <flat>
             <flat_id>86000</flat_id>
             <apartment>73</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>2</room>
@@ -52040,7 +51997,7 @@
           <flat>
             <flat_id>87542</flat_id>
             <apartment>225</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>3</room>
