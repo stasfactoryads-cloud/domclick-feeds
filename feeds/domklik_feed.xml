@@ -219,7 +219,7 @@
           <flat>
             <flat_id>451141</flat_id>
             <apartment>161</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -2068,7 +2068,7 @@
           <flat>
             <flat_id>451304</flat_id>
             <apartment>324</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>1</room>
@@ -2237,7 +2237,7 @@
           <flat>
             <flat_id>451193</flat_id>
             <apartment>213</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>1</room>
@@ -2258,7 +2258,7 @@
           <flat>
             <flat_id>451226</flat_id>
             <apartment>246</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>11</floor>
             <room>1</room>
@@ -2609,7 +2609,7 @@
           <flat>
             <flat_id>451449</flat_id>
             <apartment>469</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>2</room>
@@ -2803,7 +2803,7 @@
           <flat>
             <flat_id>451289</flat_id>
             <apartment>309</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>7</floor>
             <room>2</room>
@@ -3305,27 +3305,6 @@
             <area>56.25</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 56.25 кв.м, этаж 11 из 12. ЖК «Оптимист» от ГК «ПСК». Рядом метро Бухарестская, 10 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>451150</flat_id>
-            <apartment>170</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>4</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-d70a8e108b8596e6.jpg</plan>
-            </plans>
-            <price>25982700</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>57.29</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 57.29 кв.м, этаж 4 из 12. ЖК «Оптимист» от ГК «ПСК». Рядом метро Бухарестская, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>451399</flat_id>
@@ -7907,7 +7886,7 @@
           <flat>
             <flat_id>415710</flat_id>
             <apartment>125</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>13</floor>
             <room>2</room>
@@ -8886,7 +8865,7 @@
           <flat>
             <flat_id>415858</flat_id>
             <apartment>26</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -9747,7 +9726,7 @@
           <flat>
             <flat_id>416035</flat_id>
             <apartment>203</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -12922,7 +12901,7 @@
           <flat>
             <flat_id>432152</flat_id>
             <apartment>339</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -12944,7 +12923,7 @@
           <flat>
             <flat_id>432080</flat_id>
             <apartment>273</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -12966,7 +12945,7 @@
           <flat>
             <flat_id>432081</flat_id>
             <apartment>274</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -13074,9 +13053,75 @@
             <description>3-комнатная квартира, 129.54 кв.м, этаж 7 из 9. ЖК «Акватория» от ГК «ПСК». Рядом метро Петроградская, 5 мин на машине.</description>
           </flat>
           <flat>
+            <flat_id>432157</flat_id>
+            <apartment>344</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>6</floor>
+            <room>3</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-970e947267c96d37.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>90477750</price>
+            <discounts>
+              <discount>
+                <value>20.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>109.67</area>
+            <housing_type>0</housing_type>
+            <description>3-комнатная квартира, 109.67 кв.м, этаж 6 из 9. ЖК «Акватория» от ГК «ПСК». Рядом метро Петроградская, 5 мин на машине.</description>
+          </flat>
+          <flat>
+            <flat_id>432085</flat_id>
+            <apartment>278</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>6</floor>
+            <room>3</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-a82ab1b003cfb09a.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>90486000</price>
+            <discounts>
+              <discount>
+                <value>20.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>109.68</area>
+            <housing_type>0</housing_type>
+            <description>3-комнатная квартира, 109.68 кв.м, этаж 6 из 9. ЖК «Акватория» от ГК «ПСК». Рядом метро Петроградская, 5 мин на машине.</description>
+          </flat>
+          <flat>
+            <flat_id>432086</flat_id>
+            <apartment>279</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>6</floor>
+            <room>3</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-acc2a20948f836d5.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>90527250</price>
+            <discounts>
+              <discount>
+                <value>20.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>109.73</area>
+            <housing_type>0</housing_type>
+            <description>3-комнатная квартира, 109.73 кв.м, этаж 6 из 9. ЖК «Акватория» от ГК «ПСК». Рядом метро Петроградская, 5 мин на машине.</description>
+          </flat>
+          <flat>
             <flat_id>432031</flat_id>
             <apartment>224</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>4</room>
@@ -13162,31 +13207,9 @@
             <description>3-комнатная квартира, 111.17 кв.м, этаж 5 из 9. ЖК «Акватория» от ГК «ПСК». Рядом метро Петроградская, 5 мин на машине.</description>
           </flat>
           <flat>
-            <flat_id>432090</flat_id>
-            <apartment>283</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>7</floor>
-            <room>3</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-19e448dbab2de1f3.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>93228000</price>
-            <discounts>
-              <discount>
-                <value>20.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>109.68</area>
-            <housing_type>0</housing_type>
-            <description>3-комнатная квартира, 109.68 кв.м, этаж 7 из 9. ЖК «Акватория» от ГК «ПСК». Рядом метро Петроградская, 5 мин на машине.</description>
-          </flat>
-          <flat>
             <flat_id>432035</flat_id>
             <apartment>228</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>7</floor>
             <room>4</room>
@@ -13340,7 +13363,7 @@
           <flat>
             <flat_id>432153</flat_id>
             <apartment>340</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -13516,7 +13539,7 @@
           <flat>
             <flat_id>432024</flat_id>
             <apartment>217</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>4</room>
@@ -13538,7 +13561,7 @@
           <flat>
             <flat_id>432023</flat_id>
             <apartment>216</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>5</room>
@@ -23773,7 +23796,7 @@
           <flat>
             <flat_id>374796</flat_id>
             <apartment>712</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>3</room>
@@ -24267,7 +24290,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3cf205b51ec0ffff.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>17317145</price>
+            <price>17317141</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24289,7 +24312,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-8202acb8ea9e44bb.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>17475046</price>
+            <price>17475033</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24311,7 +24334,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-bfa232a8ed700133.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>17509708</price>
+            <price>17509721</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24333,7 +24356,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-9d6ed7c127cb67a0.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>17544369</price>
+            <price>17544373</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24355,7 +24378,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c6e444ca6c26dcc8.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22090387</price>
+            <price>22090405</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24377,7 +24400,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-575e85e9f6a36821.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22290187</price>
+            <price>22290205</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24399,7 +24422,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-8cd560c1433b9f53.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22465012</price>
+            <price>22464994</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24421,7 +24444,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-7ea82e0ad47a1b85.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22509967</price>
+            <price>22509985</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24443,7 +24466,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-60273df13764face.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22554922</price>
+            <price>22554928</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24465,7 +24488,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-b94397accd5cd0ac.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22644832</price>
+            <price>22644814</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24487,7 +24510,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-987d0d73c3ccf7f4.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22986559</price>
+            <price>22986540</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24509,7 +24532,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-b52684f73df81dab.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23205609</price>
+            <price>23205590</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24531,7 +24554,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-6e820165d227e025.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23216428</price>
+            <price>23216448</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24553,7 +24576,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-7544fe04d9d1c8cb.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23254895</price>
+            <price>23254914</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24575,7 +24598,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c23b70f9a3d081fb.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23298705</price>
+            <price>23298724</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24597,7 +24620,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-91bfc466452e97bd.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23443678</price>
+            <price>23443698</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24619,7 +24642,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2329ea4eb0c762da.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23452040</price>
+            <price>23452059</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24641,7 +24664,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a80d959fde7272ec.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23494809</price>
+            <price>23494816</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24663,7 +24686,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-5263dceb9f24cbc5.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23545940</price>
+            <price>23545933</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24685,7 +24708,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3d226b8965b73abe.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23699334</price>
+            <price>23699341</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24707,7 +24730,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-67cf702d33ec970c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23750465</price>
+            <price>23750458</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24729,7 +24752,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-4d2767c96149d1e5.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23801596</price>
+            <price>23801576</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24751,7 +24774,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-f4deccb987cb8b00.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>27900559</price>
+            <price>27900586</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24773,7 +24796,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a4cc191927583feb.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28209853</price>
+            <price>28209862</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24795,7 +24818,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-53b0fd287277bad4.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28345640</price>
+            <price>28345614</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24805,28 +24828,6 @@
             <area>60.35</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 60.35 кв.м, этаж 5 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401921</flat_id>
-            <apartment>359</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-b906889a30c03b05.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>28592390</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>60.25</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 60.25 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401900</flat_id>
@@ -24839,7 +24840,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-bdd3a02c51150342.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28617215</price>
+            <price>28617189</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24849,6 +24850,50 @@
             <area>60.35</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 60.35 кв.м, этаж 9 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401921</flat_id>
+            <apartment>359</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>2</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-b906889a30c03b05.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>28875911</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>60.25</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 60.25 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401922</flat_id>
+            <apartment>360</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>2</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-b82c91e66ec1f2fc.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>29107447</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>62.74</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 62.74 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401926</flat_id>
@@ -24861,7 +24906,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-ef21b89155236202.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28901171</price>
+            <price>29191762</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24875,7 +24920,7 @@
           <flat>
             <flat_id>401931</flat_id>
             <apartment>369</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -24883,7 +24928,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-84a90956207db2b9.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28968953</price>
+            <price>29259597</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24893,28 +24938,6 @@
             <area>60.25</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 60.25 кв.м, этаж 4 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401922</flat_id>
-            <apartment>360</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-b82c91e66ec1f2fc.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>29107438</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>62.74</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 62.74 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401927</flat_id>
@@ -24927,7 +24950,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-9e200cbbf8971a3e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29421138</price>
+            <price>29421147</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24949,7 +24972,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-25a00ea601aa145f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29491721</price>
+            <price>29491712</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -24959,28 +24982,6 @@
             <area>62.74</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 62.74 кв.м, этаж 4 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401946</flat_id>
-            <apartment>384</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>7</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-316d6407f2a7e651.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>29511203</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>60.25</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 60.25 кв.м, этаж 7 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401937</flat_id>
@@ -24993,7 +24994,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-57b219f5c457701b.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29562303</price>
+            <price>29562276</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25003,28 +25004,6 @@
             <area>62.74</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 62.74 кв.м, этаж 5 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401951</flat_id>
-            <apartment>389</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>8</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-a2b9457ef29e499d.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>29578984</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>60.25</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 60.25 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401952</flat_id>
@@ -25037,7 +25016,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-358b29b265c6119e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29766208</price>
+            <price>29766217</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25047,6 +25026,50 @@
             <area>62.74</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 62.74 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401946</flat_id>
+            <apartment>384</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>7</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-316d6407f2a7e651.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>29808935</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>60.25</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 60.25 кв.м, этаж 7 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401951</flat_id>
+            <apartment>389</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>8</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-a2b9457ef29e499d.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>29876699</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>60.25</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 60.25 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401967</flat_id>
@@ -25059,7 +25082,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2e9c8251a19b9aae.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29977956</price>
+            <price>29977983</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25081,7 +25104,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-95a66623f5268e23.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>30618959</price>
+            <price>30926761</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25103,7 +25126,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-0f0a942b92ec551c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31086900</price>
+            <price>31395201</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25117,7 +25140,7 @@
           <flat>
             <flat_id>401863</flat_id>
             <apartment>301</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -25125,7 +25148,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-0702129d1ab5b6db.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31676228</price>
+            <price>31991207</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25147,7 +25170,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3d5ca148328bfb19.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31742100</price>
+            <price>32057743</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25161,7 +25184,7 @@
           <flat>
             <flat_id>401868</flat_id>
             <apartment>306</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>2</room>
@@ -25169,7 +25192,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-64554c3872080d1a.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>33458100</price>
+            <price>33795766</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25191,7 +25214,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-bfa6e0f639e1a0ea.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>35651458</price>
+            <price>35651469</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25201,50 +25224,6 @@
             <area>76.27</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 76.27 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401919</flat_id>
-            <apartment>357</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-c94ceb7aabb65cb5.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>35814089</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>68.47</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 68.47 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401918</flat_id>
-            <apartment>356</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-3e970ff9fa9c8f01.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>35962970</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>79.29</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 79.29 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401801</flat_id>
@@ -25257,7 +25236,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-db8d73cbd662d1b5.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36032808</price>
+            <price>36032819</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25279,7 +25258,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-46ee50bc059a4402.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36118611</price>
+            <price>36118600</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25289,6 +25268,50 @@
             <area>76.27</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 76.27 кв.м, этаж 4 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401918</flat_id>
+            <apartment>356</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>2</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-3e970ff9fa9c8f01.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>36140195</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>79.29</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 79.29 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401919</flat_id>
+            <apartment>357</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>2</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-c94ceb7aabb65cb5.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>36168512</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>68.47</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 68.47 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401794</flat_id>
@@ -25301,7 +25324,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-59f36caed326b21c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36363015</price>
+            <price>36363003</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25323,7 +25346,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-fee357e046ef308a.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36369331</price>
+            <price>36546533</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25333,50 +25356,6 @@
             <area>79.29</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 79.29 кв.м, этаж 3 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401928</flat_id>
-            <apartment>366</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>4</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-a240dfb66e90a7b6.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>36458533</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>79.29</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 79.29 кв.м, этаж 4 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401924</flat_id>
-            <apartment>362</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>3</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-6dc394f0fc072516.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>36541583</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>68.47</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 68.47 кв.м, этаж 3 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401793</flat_id>
@@ -25389,7 +25368,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-18192773a9eecc2c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36565937</price>
+            <price>36565900</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25399,6 +25378,28 @@
             <area>85.0</area>
             <housing_type>0</housing_type>
             <description>3-комнатная квартира, 85.0 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401928</flat_id>
+            <apartment>366</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>4</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-a240dfb66e90a7b6.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>36645132</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>79.29</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 79.29 кв.м, этаж 4 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401799</flat_id>
@@ -25411,7 +25412,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3c1de6d45459ff39.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36770615</price>
+            <price>36770603</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25433,7 +25434,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-e07876bc67154637.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36862325</price>
+            <price>36862289</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25443,6 +25444,28 @@
             <area>81.52</area>
             <housing_type>0</housing_type>
             <description>3-комнатная квартира, 81.52 кв.м, этаж 4 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401924</flat_id>
+            <apartment>362</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>3</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-6dc394f0fc072516.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>36904041</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>68.47</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 68.47 кв.м, этаж 3 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401798</flat_id>
@@ -25455,7 +25478,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-696f4264626e2d54.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36990937</price>
+            <price>36990900</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25477,7 +25500,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-7327353061a023ba.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>37086562</price>
+            <price>37086600</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25499,7 +25522,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-ea1210501e5d8fad.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>37182187</price>
+            <price>37182200</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25521,7 +25544,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-b3df2be1e6530b34.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>37647883</price>
+            <price>37834482</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25543,7 +25566,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-9d6e187b75e48497.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>38180937</price>
+            <price>38180900</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25553,28 +25576,6 @@
             <area>85.0</area>
             <housing_type>0</housing_type>
             <description>3-комнатная квартира, 85.0 кв.м, этаж 7 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401943</flat_id>
-            <apartment>381</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>7</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-99b1fa80146f4298.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>38183090</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>79.29</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 79.29 кв.м, этаж 7 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401819</flat_id>
@@ -25587,7 +25588,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-d7cc4a761dd11895.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>38299115</price>
+            <price>38299150</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25599,39 +25600,17 @@
             <description>3-комнатная квартира, 81.52 кв.м, этаж 7 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>401903</flat_id>
-            <apartment>341</apartment>
-            <booking>1</booking>
+            <flat_id>401943</flat_id>
+            <apartment>381</apartment>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
-            <floor>10</floor>
+            <floor>7</floor>
             <room>2</room>
             <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-0616d65526bdace8.jpg</plan>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-99b1fa80146f4298.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>38387700</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>62.4</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 62.4 кв.м, этаж 10 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401948</flat_id>
-            <apartment>386</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>8</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-a6cc7a8ac3271b42.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>38629096</price>
+            <price>38369643</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25640,7 +25619,7 @@
             </discounts>
             <area>79.29</area>
             <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 79.29 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+            <description>2-комнатная квартира, 79.29 кв.м, этаж 7 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401823</flat_id>
@@ -25653,7 +25632,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-58184167e4acc01a.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>38648437</price>
+            <price>38648400</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25675,7 +25654,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-88dc67a04c650cb8.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>38757665</price>
+            <price>38757676</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25685,6 +25664,50 @@
             <area>81.52</area>
             <housing_type>0</housing_type>
             <description>3-комнатная квартира, 81.52 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401903</flat_id>
+            <apartment>341</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>10</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-0616d65526bdace8.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>38769413</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>62.4</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 62.4 кв.м, этаж 10 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401948</flat_id>
+            <apartment>386</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>8</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-a6cc7a8ac3271b42.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>38824954</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>79.29</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 79.29 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401828</flat_id>
@@ -25697,7 +25720,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-5cd152d6030133a0.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>39126562</price>
+            <price>39126600</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25719,7 +25742,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-7cf5c9d8e2d27cae.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>39206025</price>
+            <price>39206036</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25741,7 +25764,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-dc294c546ad206b6.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>39967115</price>
+            <price>40162996</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25755,7 +25778,7 @@
           <flat>
             <flat_id>401949</flat_id>
             <apartment>387</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>2</room>
@@ -25763,7 +25786,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-f34eedc215aadfbc.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>41907919</price>
+            <price>42326784</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25773,28 +25796,6 @@
             <area>68.47</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 68.47 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401964</flat_id>
-            <apartment>402</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>11</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-3d529007ddf0b59a.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>44954834</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>68.47</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 68.47 кв.м, этаж 11 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401795</flat_id>
@@ -25807,7 +25808,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-4ffd7c4b80f66597.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>45240055</price>
+            <price>45240041</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25817,6 +25818,28 @@
             <area>89.84</area>
             <housing_type>0</housing_type>
             <description>3-комнатная квартира, 89.84 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401964</flat_id>
+            <apartment>402</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>11</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-3d529007ddf0b59a.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>45405920</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>68.47</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 68.47 кв.м, этаж 11 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401800</flat_id>
@@ -25829,7 +25852,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-f787b0e42c770f51.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>45700485</price>
+            <price>45700445</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25851,7 +25874,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-169a685e2eb8d70c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>50135980</price>
+            <price>50136023</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25873,7 +25896,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3ed9f565d1a0f781.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>51178838</price>
+            <price>51178823</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25895,7 +25918,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-9fdf51db0200c4a8.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>52711358</price>
+            <price>52711373</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25917,7 +25940,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-4718e6fb52cd3962.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>53220708</price>
+            <price>53220723</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25939,7 +25962,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-7f58deb6612cd129.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>54368041</price>
+            <price>54368056</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25961,7 +25984,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-03b9f41f090b1216.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>55724696</price>
+            <price>55724742</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -25983,7 +26006,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a5a9b44f5673ef5f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>55818393</price>
+            <price>55818408</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26021,7 +26044,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-26642b1d48cbf8ba.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>57739139</price>
+            <price>57739096</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26043,7 +26066,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-1ebaa182fc79ed5f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>60453478</price>
+            <price>60453493</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26065,7 +26088,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-f36ad606dbbaefaa.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>61013226</price>
+            <price>61013241</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26087,7 +26110,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-1c931f6d34902539.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>62159800</price>
+            <price>62159755</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26109,7 +26132,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-68150656384c786c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>63027833</price>
+            <price>63027859</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26131,7 +26154,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-ea9880eb567e6c91.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>71625483</price>
+            <price>71625507</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26188,7 +26211,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-8b6f74be50e43b9e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>16994490</price>
+            <price>16994486</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26210,7 +26233,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-53ee1b4e1d98f2f6.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>17027621</price>
+            <price>17027608</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26232,7 +26255,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-b4220ade14d570aa.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>17178553</price>
+            <price>17178566</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26254,7 +26277,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-17fb28e5cc3ec6c5.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>17539315</price>
+            <price>17539311</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26276,7 +26299,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-0129e8f131a3b20f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>17704971</price>
+            <price>17704958</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26298,7 +26321,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-882788b41708af6e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>19996956</price>
+            <price>19996972</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26320,7 +26343,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-4fe12de03ca4a22f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>20090936</price>
+            <price>20090931</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26342,7 +26365,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-74c447e86ae801f2.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>20179306</price>
+            <price>20179322</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26364,7 +26387,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-b72f689bb24060c1.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>20261036</price>
+            <price>20261031</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26386,7 +26409,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-6a076453f2698122.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>20471066</price>
+            <price>20471082</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26408,7 +26431,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-71e8324b513d2135.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>20794132</price>
+            <price>20794147</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26430,7 +26453,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-4f566a2f8a013b7e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>20828092</price>
+            <price>20828107</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26452,7 +26475,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-0d58333f0771adb5.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>20917824</price>
+            <price>20917819</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26474,7 +26497,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a17d94b2b8482180.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21118409</price>
+            <price>21118404</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26496,7 +26519,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-e61cea779ea6802d.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21158313</price>
+            <price>21158318</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26518,7 +26541,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-ffbc0a7c8bb1d7ee.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21383696</price>
+            <price>21383691</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26540,7 +26563,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-ada6afb34af6503f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21575058</price>
+            <price>21575043</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26562,7 +26585,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-023e33e9c4d16fd9.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21685582</price>
+            <price>21685577</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26584,7 +26607,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-22bb91b644294aab.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21715923</price>
+            <price>21715917</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26606,7 +26629,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a07130c359999039.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21762168</price>
+            <price>21762153</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26644,7 +26667,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-f395a231cbcbb906.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21920573</price>
+            <price>21920567</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26666,7 +26689,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-d81d0a23fd04c5f5.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>21966619</price>
+            <price>21966601</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26688,7 +26711,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-5a990371e0d3de44.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22012665</price>
+            <price>22012683</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26710,7 +26733,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2c4288b96ac97c8d.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22014478</price>
+            <price>22014460</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26732,7 +26755,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-40a9403046876265.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22099641</price>
+            <price>22099647</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26754,7 +26777,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-e569b8758f69ce55.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22101592</price>
+            <price>22101607</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26776,7 +26799,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-545d239475530e96.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22140641</price>
+            <price>22140656</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26798,7 +26821,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-6361d9619309ade5.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22145688</price>
+            <price>22145682</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26820,7 +26843,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-d22843b2eb395735.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22191734</price>
+            <price>22191716</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26842,7 +26865,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-71eb3869bcf057e9.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22212028</price>
+            <price>22212010</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26864,7 +26887,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-522a36bf5d031c3c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22283826</price>
+            <price>22283832</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26886,7 +26909,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-4d8fee8228089439.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22300925</price>
+            <price>22300931</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26908,7 +26931,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-fcdd133c9fa58342.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22434271</price>
+            <price>22434289</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26930,7 +26953,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-b69394524530a1c4.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>22478720</price>
+            <price>22478726</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26952,7 +26975,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-7f105ce31d7f165e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23006506</price>
+            <price>23236957</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26974,7 +26997,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-5790c4d1d0bed72f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23224728</price>
+            <price>23455167</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -26996,7 +27019,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-e98c00fbf5ae6094.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23766564</price>
+            <price>24002724</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27018,7 +27041,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-e48110789c8e3c63.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>24005514</price>
+            <price>24247296</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27040,7 +27063,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-bf05c0d316615f4b.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>24065251</price>
+            <price>24307006</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27054,7 +27077,7 @@
           <flat>
             <flat_id>401722</flat_id>
             <apartment>160</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -27062,7 +27085,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-9ff1aa126577395a.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>24113041</price>
+            <price>24354796</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27084,7 +27107,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-adbde4cbb89cc605.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>24220569</price>
+            <price>24462351</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27098,7 +27121,7 @@
           <flat>
             <flat_id>401750</flat_id>
             <apartment>188</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>1</room>
@@ -27106,7 +27129,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a693033d343fa5b2.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>24328096</price>
+            <price>24569851</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27128,7 +27151,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3ef5ef1f5ce07f4b.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>25013088</price>
+            <price>25263565</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27142,7 +27165,7 @@
           <flat>
             <flat_id>401672</flat_id>
             <apartment>110</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>1</room>
@@ -27150,7 +27173,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2d04610b7879ab4a.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>25540016</price>
+            <price>25795515</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27172,7 +27195,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-bb8a5ff38cf45e86.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>27610410</price>
+            <price>27889517</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27194,7 +27217,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2261a3ba9ddf71be.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28628079</price>
+            <price>28628106</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27216,7 +27239,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-30d49c451ec26d07.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28937029</price>
+            <price>28937056</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27226,28 +27249,6 @@
             <area>61.79</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 61.79 кв.м, этаж 3 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401608</flat_id>
-            <apartment>46</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>8</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-4fc89a5b7dc23bf6.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>28998850</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>53.92</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 53.92 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401567</flat_id>
@@ -27260,7 +27261,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-461ce9d97e20dff8.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29154181</price>
+            <price>29154209</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27282,7 +27283,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-8e1794d914342fe0.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29205256</price>
+            <price>29205284</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27292,6 +27293,28 @@
             <area>62.9</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 62.9 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401608</flat_id>
+            <apartment>46</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>8</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-4fc89a5b7dc23bf6.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>29290676</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>53.92</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 53.92 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401640</flat_id>
@@ -27304,7 +27327,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-bf1da27668d8e2e3.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29300653</price>
+            <price>29300643</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27314,28 +27337,6 @@
             <area>64.53</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 64.53 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401615</flat_id>
-            <apartment>53</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>9</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-e5d904f464652869.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>29302150</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>53.92</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 53.92 кв.м, этаж 9 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401574</flat_id>
@@ -27348,7 +27349,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-00682425b3e4af81.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29468131</price>
+            <price>29468159</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27370,7 +27371,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-49510cb504be95ad.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29519756</price>
+            <price>29519784</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27392,7 +27393,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-546e65fee7c81010.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29590518</price>
+            <price>29590528</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27402,6 +27403,28 @@
             <area>62.9</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 62.9 кв.м, этаж 4 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401615</flat_id>
+            <apartment>53</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>9</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-e5d904f464652869.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>29593960</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>53.92</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 53.92 кв.м, этаж 9 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401650</flat_id>
@@ -27414,7 +27437,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-19d1f2f7bd9ebd71.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29703965</price>
+            <price>29703994</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27436,7 +27459,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-9d325d57ef3e17e4.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>30335028</price>
+            <price>30335037</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27458,7 +27481,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-0bbe3062c288fbef.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>30744386</price>
+            <price>30744377</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27480,7 +27503,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2242f2e2d5c75d08.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>30930035</price>
+            <price>30930064</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27502,7 +27525,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-437006fdfb2e9047.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31037881</price>
+            <price>31037909</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27524,7 +27547,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c61f268ce334c11d.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31091955</price>
+            <price>31091928</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27546,7 +27569,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c52c3229b85ec50d.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31092256</price>
+            <price>31092284</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27568,7 +27591,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-517f4cdcafa6ca50.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31431800</price>
+            <price>31431773</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27590,7 +27613,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2f02314147b47aed.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31453865</price>
+            <price>31453874</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27612,7 +27635,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-49ad839e94aff132.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31508968</price>
+            <price>31508978</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27634,7 +27657,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-ce334dc9d5e251aa.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31655998</price>
+            <price>31655988</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27656,7 +27679,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c4f461c8cd941aa8.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31807059</price>
+            <price>31807050</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27678,7 +27701,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-fc379a2ce068b917.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31862781</price>
+            <price>31862772</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27700,7 +27723,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-5dea690e0636fe41.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>31994484</price>
+            <price>31994473</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27722,7 +27745,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-8a81e6948932c944.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32119214</price>
+            <price>32119241</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27744,7 +27767,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-e39d19a046bbe339.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32152404</price>
+            <price>32152395</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27766,7 +27789,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c6ad63c2570397f8.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32208731</price>
+            <price>32208722</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27788,7 +27811,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-5c9918bb87dde471.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32358834</price>
+            <price>32358823</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27810,7 +27833,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-fbf8e53fc64406ed.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32365828</price>
+            <price>32365818</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27832,7 +27855,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-45c448691179c110.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32440813</price>
+            <price>32440780</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27854,7 +27877,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-6966f748c833abf3.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32522791</price>
+            <price>32522824</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27876,7 +27899,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-f0ad6ef88291386e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32677640</price>
+            <price>32677651</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27898,7 +27921,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a5b965aad8ac7751.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32759619</price>
+            <price>32759608</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27920,7 +27943,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3b3c567fee3218af.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>32908493</price>
+            <price>32908466</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27942,7 +27965,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2cd8f68a5473666f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>33005555</price>
+            <price>33005566</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27964,7 +27987,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3d9ba7ce9bdb0986.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>33379907</price>
+            <price>33379940</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -27986,7 +28009,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-5316f77794f0ecf2.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>33749307</price>
+            <price>33749340</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28008,7 +28031,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-f6b600da414b65d1.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>33832422</price>
+            <price>33832433</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28030,7 +28053,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-e88ad730deacdaac.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>33915537</price>
+            <price>33915526</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28052,7 +28075,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-7a85f729dc55482c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>34783627</price>
+            <price>34783660</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28074,7 +28097,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c2aa9c7cddd21bf6.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>35199202</price>
+            <price>35199213</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28096,7 +28119,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c39e7c4e75453470.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>35408830</price>
+            <price>35408841</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28118,7 +28141,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-744c2b53145a6426.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>35605542</price>
+            <price>35605553</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28140,7 +28163,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-f0f7d880558106e6.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>35787180</price>
+            <price>35787191</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28162,7 +28185,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-aeac22dd69be323b.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>36427457</price>
+            <price>36427446</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28184,7 +28207,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-66ee960322ecb0cc.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>37858646</price>
+            <price>37858680</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28206,7 +28229,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-ec09b7678282e18c.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>38359960</price>
+            <price>38359971</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28216,28 +28239,6 @@
             <area>75.67</area>
             <housing_type>0</housing_type>
             <description>3-комнатная квартира, 75.67 кв.м, этаж 7 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401569</flat_id>
-            <apartment>7</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-71d691296e7409c2.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>38723306</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>89.34</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 89.34 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401741</flat_id>
@@ -28250,7 +28251,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-6131c2cd6f140ab4.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>38785604</price>
+            <price>38785593</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28260,6 +28261,50 @@
             <area>75.67</area>
             <housing_type>0</housing_type>
             <description>3-комнатная квартира, 75.67 кв.м, этаж 8 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401569</flat_id>
+            <apartment>7</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>2</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-71d691296e7409c2.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>39112211</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>89.34</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 89.34 кв.м, этаж 2 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>401748</flat_id>
+            <apartment>186</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>9</floor>
+            <room>3</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-9a46796732d72f59.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>39201778</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>75.67</area>
+            <housing_type>0</housing_type>
+            <description>3-комнатная квартира, 75.67 кв.м, этаж 9 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401696</flat_id>
@@ -28272,7 +28317,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3da8c6f2cfc4e337.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>38993878</price>
+            <price>39383177</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28294,7 +28339,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a4ca28c0c77b1148.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>39170006</price>
+            <price>39558911</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28304,28 +28349,6 @@
             <area>89.34</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 89.34 кв.м, этаж 3 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>401748</flat_id>
-            <apartment>186</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>9</floor>
-            <room>3</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-9a46796732d72f59.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>39201789</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>75.67</area>
-            <housing_type>0</housing_type>
-            <description>3-комнатная квартира, 75.67 кв.м, этаж 9 из 12. ЖК «Галерная гавань» от ГК «ПСК». Рядом метро Приморская, 20 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>401583</flat_id>
@@ -28338,7 +28361,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-25c1c67cdb4f23d8.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>39270513</price>
+            <price>39659392</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28360,7 +28383,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a95cd043e6532d61.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>39418128</price>
+            <price>39807427</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28382,7 +28405,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a642604321c19a73.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>39513584</price>
+            <price>39912841</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28404,7 +28427,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-6b524f1267da85ba.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>40353761</price>
+            <price>40753124</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28426,7 +28449,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-a60b48a03771804e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>42059084</price>
+            <price>42478305</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28448,7 +28471,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c1f094b7ddb1d043.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>42966956</price>
+            <price>43397903</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28470,7 +28493,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-9c77d2d35af77ecf.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>43557591</price>
+            <price>43557548</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28492,7 +28515,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-21ebd61608a592f7.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>44158966</price>
+            <price>44158980</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28527,7 +28550,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-7397a4070726d57e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>23088623</price>
+            <price>23088613</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28581,7 +28604,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-34973cfdd391fe8e.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28182153</price>
+            <price>28182177</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28603,7 +28626,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-ecdde869cb1e6b39.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28452453</price>
+            <price>28452477</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28625,7 +28648,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-9c8e488ad71eff7f.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28513271</price>
+            <price>28513279</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28647,7 +28670,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-6b0aee752d20e7fa.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28574088</price>
+            <price>28574080</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28669,7 +28692,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-bd82c1da774e3386.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>28810601</price>
+            <price>28810609</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28691,7 +28714,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-3f865fe4eb3889f8.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29615355</price>
+            <price>29615364</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28713,7 +28736,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-e30fb52153293b92.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29926155</price>
+            <price>29926164</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28735,7 +28758,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-216ca3edeb472cd3.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>29988315</price>
+            <price>29988324</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28757,7 +28780,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-0147d796e38c9bcd.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>30058245</price>
+            <price>30058235</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28779,7 +28802,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-22659457fd722526.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>30337965</price>
+            <price>30337955</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28801,7 +28824,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-34269a22431d9804.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>40274803</price>
+            <price>40274842</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28823,7 +28846,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-2794392dd2773c78.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>40718053</price>
+            <price>40718092</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28845,7 +28868,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-5fad3ae3f09980c9.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>40806703</price>
+            <price>40806742</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28867,7 +28890,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c3502570810487bc.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>40906434</price>
+            <price>40906447</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -28889,7 +28912,7 @@
               <plan>https://feedhub.realty/feed-evel/plans/plan-c98c196b38c62f87.jpg</plan>
             </plans>
             <renovation>без отделки</renovation>
-            <price>41305359</price>
+            <price>41305372</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -29046,27 +29069,6 @@
             <area>24.2</area>
             <housing_type>0</housing_type>
             <description>Студия, 24.2 кв.м, этаж 5 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
-            <flat_id>139377</flat_id>
-            <apartment>150</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>5</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-9ca3ad68100507ab.jpg</plan>
-            </plans>
-            <price>10684876</price>
-            <discounts>
-              <discount>
-                <value>10.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>36.4</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 36.4 кв.м, этаж 5 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
             <flat_id>139316</flat_id>
@@ -29373,30 +29375,9 @@
             <description>Студия, 27.65 кв.м, этаж 5 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
-            <flat_id>335017</flat_id>
-            <apartment>33</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>1</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-a975eff7e51775f2.jpg</plan>
-            </plans>
-            <price>11071400</price>
-            <discounts>
-              <discount>
-                <value>10.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>39.4</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 39.4 кв.м, этаж 1 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
             <flat_id>335014</flat_id>
             <apartment>30</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>1</floor>
             <room>1</room>
@@ -29647,7 +29628,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-ff910786f8e4b16f.jpg</plan>
             </plans>
-            <price>10312668</price>
+            <price>10365868</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -29668,7 +29649,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-d44e442f3114ae52.jpg</plan>
             </plans>
-            <price>10314222</price>
+            <price>10367599</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -29689,7 +29670,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-ff910786f8e4b16f.jpg</plan>
             </plans>
-            <price>10324182</price>
+            <price>10377382</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -29710,7 +29691,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-ff910786f8e4b16f.jpg</plan>
             </plans>
-            <price>10335582</price>
+            <price>10388782</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -29720,69 +29701,6 @@
             <area>32.3</area>
             <housing_type>0</housing_type>
             <description>1-комнатная квартира, 32.3 кв.м, этаж 5 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
-            <flat_id>394924</flat_id>
-            <apartment>35</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-b023e253c497eb8d.jpg</plan>
-            </plans>
-            <price>10415303</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>35.6</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 35.6 кв.м, этаж 2 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
-            <flat_id>394905</flat_id>
-            <apartment>16</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>3</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-373de930bef01921.jpg</plan>
-            </plans>
-            <price>10567101</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>35.9</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 35.9 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
-            <flat_id>394917</flat_id>
-            <apartment>28</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>5</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-373de930bef01921.jpg</plan>
-            </plans>
-            <price>10592696</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>35.9</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 35.9 кв.м, этаж 5 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
             <flat_id>394951</flat_id>
@@ -29804,6 +29722,48 @@
             <area>39.3</area>
             <housing_type>0</housing_type>
             <description>1-комнатная квартира, 39.3 кв.м, этаж 1 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
+          </flat>
+          <flat>
+            <flat_id>394905</flat_id>
+            <apartment>16</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>3</floor>
+            <room>1</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-373de930bef01921.jpg</plan>
+            </plans>
+            <price>10622007</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>35.9</area>
+            <housing_type>0</housing_type>
+            <description>1-комнатная квартира, 35.9 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
+          </flat>
+          <flat>
+            <flat_id>394917</flat_id>
+            <apartment>28</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>5</floor>
+            <room>1</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-373de930bef01921.jpg</plan>
+            </plans>
+            <price>10647602</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>35.9</area>
+            <housing_type>0</housing_type>
+            <description>1-комнатная квартира, 35.9 кв.м, этаж 5 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
             <flat_id>394903</flat_id>
@@ -29892,7 +29852,7 @@
           <flat>
             <flat_id>394970</flat_id>
             <apartment>81</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -30269,7 +30229,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-ca15b1f33445c359.jpg</plan>
             </plans>
-            <price>10785229</price>
+            <price>10837888</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -30283,14 +30243,14 @@
           <flat>
             <flat_id>394999</flat_id>
             <apartment>14</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>1</room>
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-ca15b1f33445c359.jpg</plan>
             </plans>
-            <price>10798525</price>
+            <price>10851184</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -30311,7 +30271,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-ca15b1f33445c359.jpg</plan>
             </plans>
-            <price>10811821</price>
+            <price>10864480</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -30332,7 +30292,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-555f0f2d506e2932.jpg</plan>
             </plans>
-            <price>10818448</price>
+            <price>10871531</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -30374,7 +30334,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-5badefeca627da9a.jpg</plan>
             </plans>
-            <price>11131971</price>
+            <price>11187489</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -30800,7 +30760,7 @@
           <flat>
             <flat_id>395157</flat_id>
             <apartment>87</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>0</room>
@@ -31302,27 +31262,6 @@
             <description>Студия, 26.39 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
-            <flat_id>395187</flat_id>
-            <apartment>117</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>3</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-12869a50bfbf5f52.jpg</plan>
-            </plans>
-            <price>10232188</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>33.4</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 33.4 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
             <flat_id>395165</flat_id>
             <apartment>95</apartment>
             <booking>0</booking>
@@ -31344,6 +31283,27 @@
             <description>1-комнатная квартира, 36.5 кв.м, этаж 1 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
+            <flat_id>395187</flat_id>
+            <apartment>117</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>3</floor>
+            <room>1</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-12869a50bfbf5f52.jpg</plan>
+            </plans>
+            <price>10283270</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>33.4</area>
+            <housing_type>0</housing_type>
+            <description>1-комнатная квартира, 33.4 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
+          </flat>
+          <flat>
             <flat_id>395205</flat_id>
             <apartment>135</apartment>
             <booking>0</booking>
@@ -31353,7 +31313,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-12869a50bfbf5f52.jpg</plan>
             </plans>
-            <price>10259694</price>
+            <price>10310776</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -31437,7 +31397,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-c3bf60363186d7be.jpg</plan>
             </plans>
-            <price>11270129</price>
+            <price>11326176</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -31458,7 +31418,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-726da2d89fe84baa.jpg</plan>
             </plans>
-            <price>11335517</price>
+            <price>11391564</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -32177,7 +32137,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-d606e81adb6b4feb.jpg</plan>
             </plans>
-            <price>10520470</price>
+            <price>10571294</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -32187,27 +32147,6 @@
             <area>36.0</area>
             <housing_type>0</housing_type>
             <description>1-комнатная квартира, 36.0 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
-            <flat_id>395268</flat_id>
-            <apartment>8</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-e7220a856b7f2b94.jpg</plan>
-            </plans>
-            <price>10565435</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>36.3</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 36.3 кв.м, этаж 2 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
             <flat_id>395287</flat_id>
@@ -32252,6 +32191,27 @@
             <description>1-комнатная квартира, 39.3 кв.м, этаж 1 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
+            <flat_id>395268</flat_id>
+            <apartment>8</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>2</floor>
+            <room>1</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-e7220a856b7f2b94.jpg</plan>
+            </plans>
+            <price>10616682</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>36.3</area>
+            <housing_type>0</housing_type>
+            <description>1-комнатная квартира, 36.3 кв.м, этаж 2 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
+          </flat>
+          <flat>
             <flat_id>395283</flat_id>
             <apartment>23</apartment>
             <booking>0</booking>
@@ -32261,7 +32221,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-7938ae5f24d520cd.jpg</plan>
             </plans>
-            <price>11002623</price>
+            <price>11058278</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -32282,7 +32242,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-4e31fe09219ab59d.jpg</plan>
             </plans>
-            <price>11356376</price>
+            <price>11413821</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -32313,27 +32273,6 @@
             <area>43.9</area>
             <housing_type>0</housing_type>
             <description>1-комнатная квартира, 43.9 кв.м, этаж 1 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
-            <flat_id>395328</flat_id>
-            <apartment>68</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>2</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-a02884bd2db9825b.jpg</plan>
-            </plans>
-            <price>11479058</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>37.6</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 37.6 кв.м, этаж 2 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
             <flat_id>395262</flat_id>
@@ -32771,7 +32710,7 @@
           <flat>
             <flat_id>395407</flat_id>
             <apartment>60</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>1</floor>
             <room>0</room>
@@ -33072,7 +33011,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-3f0944f5b64e7639.jpg</plan>
             </plans>
-            <price>10218129</price>
+            <price>10271200</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33093,7 +33032,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-779fadea7e0e233c.jpg</plan>
             </plans>
-            <price>10230376</price>
+            <price>10283447</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33114,7 +33053,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-b057a557e3c5268c.jpg</plan>
             </plans>
-            <price>10242623</price>
+            <price>10295694</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33135,7 +33074,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-676ba5fea52b2852.jpg</plan>
             </plans>
-            <price>10286682</price>
+            <price>10336376</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33156,7 +33095,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-b11fbd4d36f8a970.jpg</plan>
             </plans>
-            <price>10695811</price>
+            <price>10747482</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33177,7 +33116,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-570ac2c91475daec.jpg</plan>
             </plans>
-            <price>10708729</price>
+            <price>10760400</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33198,7 +33137,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-ae4ad0e1a6012580.jpg</plan>
             </plans>
-            <price>10740070</price>
+            <price>10792164</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33219,7 +33158,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-27b2cbf10ca1979e.jpg</plan>
             </plans>
-            <price>11012941</price>
+            <price>11069529</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33282,7 +33221,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-0c2e6786d0e53d42.jpg</plan>
             </plans>
-            <price>11526305</price>
+            <price>11584470</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33296,14 +33235,14 @@
           <flat>
             <flat_id>395402</flat_id>
             <apartment>55</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-0e902ee712d609cd.jpg</plan>
             </plans>
-            <price>11555388</price>
+            <price>11613552</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33324,7 +33263,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-5723c4e380e15a78.jpg</plan>
             </plans>
-            <price>11556352</price>
+            <price>11614376</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33345,7 +33284,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-b2c77452ef2b0139.jpg</plan>
             </plans>
-            <price>11599870</price>
+            <price>11657894</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33366,7 +33305,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-e6fa2f53e3ca9b4c.jpg</plan>
             </plans>
-            <price>11903717</price>
+            <price>11962164</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -33918,7 +33857,7 @@
           <flat>
             <flat_id>487554</flat_id>
             <apartment>41</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>1</room>
@@ -33998,27 +33937,6 @@
             <area>29.96</area>
             <housing_type>0</housing_type>
             <description>1-комнатная квартира, 29.96 кв.м, этаж 4 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
-          </flat>
-          <flat>
-            <flat_id>487533</flat_id>
-            <apartment>20</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>3</floor>
-            <room>1</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-763ef830e74be27e.jpg</plan>
-            </plans>
-            <price>9272248</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>30.16</area>
-            <housing_type>0</housing_type>
-            <description>1-комнатная квартира, 30.16 кв.м, этаж 3 из 5. ЖК «ПЛЮС Пулковский, сити-квартал» от ГК «ПСК». Рядом метро Московская, 15 мин на машине.</description>
           </flat>
           <flat>
             <flat_id>487521</flat_id>
@@ -35065,7 +34983,7 @@
           <flat>
             <flat_id>487720</flat_id>
             <apartment>36</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -35149,7 +35067,7 @@
           <flat>
             <flat_id>487733</flat_id>
             <apartment>49</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>0</room>
@@ -36115,7 +36033,7 @@
           <flat>
             <flat_id>487773</flat_id>
             <apartment>89</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>1</room>
@@ -37998,7 +37916,7 @@
           <flat>
             <flat_id>145884</flat_id>
             <apartment>19</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -38104,7 +38022,7 @@
             <floor>13</floor>
             <room>0</room>
             <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-89039f6ec755ab67.jpg</plan>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-d4c4bdae18a32786.jpg</plan>
             </plans>
             <renovation>предчистовая</renovation>
             <price>18246278</price>
@@ -38660,7 +38578,7 @@
           <flat>
             <flat_id>146744</flat_id>
             <apartment>663</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>2</room>
@@ -38682,7 +38600,7 @@
           <flat>
             <flat_id>146747</flat_id>
             <apartment>666</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>2</room>
@@ -38792,7 +38710,7 @@
           <flat>
             <flat_id>146585</flat_id>
             <apartment>504</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -39055,7 +38973,7 @@
           <flat>
             <flat_id>146485</flat_id>
             <apartment>404</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -42383,27 +42301,6 @@
             <description>2-комнатная квартира, 58.94 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>398579</flat_id>
-            <apartment>779</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>3</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-7dc5f7b2a8809ae8.jpg</plan>
-            </plans>
-            <price>26595765</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>57.38</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 57.38 кв.м, этаж 3 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
-          </flat>
-          <flat>
             <flat_id>397932</flat_id>
             <apartment>132</apartment>
             <booking>0</booking>
@@ -42424,27 +42321,6 @@
             <area>61.6</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 61.6 кв.м, этаж 3 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>398584</flat_id>
-            <apartment>784</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>4</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-4e97d77ec96f43b1.jpg</plan>
-            </plans>
-            <price>26729212</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>57.59</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 57.59 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>397919</flat_id>
@@ -42512,16 +42388,16 @@
             <description>2-комнатная квартира, 55.31 кв.м, этаж 2 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>398599</flat_id>
-            <apartment>799</apartment>
-            <booking>1</booking>
+            <flat_id>398579</flat_id>
+            <apartment>779</apartment>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
-            <floor>7</floor>
+            <floor>3</floor>
             <room>2</room>
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-7dc5f7b2a8809ae8.jpg</plan>
             </plans>
-            <price>26896976</price>
+            <price>26859037</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -42530,7 +42406,7 @@
             </discounts>
             <area>57.38</area>
             <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 57.38 кв.м, этаж 7 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+            <description>2-комнатная квартира, 57.38 кв.м, этаж 3 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>398115</flat_id>
@@ -42555,46 +42431,25 @@
             <description>2-комнатная квартира, 62.02 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>398580</flat_id>
-            <apartment>780</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>3</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-59ad87aa7a72ad2e.jpg</plan>
-            </plans>
-            <price>26952978</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>56.75</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 56.75 кв.м, этаж 3 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>398585</flat_id>
-            <apartment>785</apartment>
-            <booking>1</booking>
+            <flat_id>398584</flat_id>
+            <apartment>784</apartment>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
             <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-5512883aee447e9a.jpg</plan>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-4e97d77ec96f43b1.jpg</plan>
             </plans>
-            <price>27024149</price>
+            <price>26993449</price>
             <discounts>
               <discount>
                 <value>15.0</value>
                 <description>Скидка по акции</description>
               </discount>
             </discounts>
-            <area>56.75</area>
+            <area>57.59</area>
             <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 56.75 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+            <description>2-комнатная квартира, 57.59 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>397933</flat_id>
@@ -42685,16 +42540,16 @@
             <description>2-комнатная квартира, 59.22 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>398619</flat_id>
-            <apartment>819</apartment>
-            <booking>0</booking>
+            <flat_id>398599</flat_id>
+            <apartment>799</apartment>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
-            <floor>11</floor>
+            <floor>7</floor>
             <room>2</room>
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-7dc5f7b2a8809ae8.jpg</plan>
             </plans>
-            <price>27191436</price>
+            <price>27166999</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -42703,7 +42558,28 @@
             </discounts>
             <area>57.38</area>
             <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 57.38 кв.м, этаж 11 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+            <description>2-комнатная квартира, 57.38 кв.м, этаж 7 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>398580</flat_id>
+            <apartment>780</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>3</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-59ad87aa7a72ad2e.jpg</plan>
+            </plans>
+            <price>27220037</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>56.75</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 56.75 кв.м, этаж 3 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>397807</flat_id>
@@ -42837,6 +42713,27 @@
             <description>2-комнатная квартира, 62.87 кв.м, этаж 3 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
+            <flat_id>398585</flat_id>
+            <apartment>785</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>4</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-5512883aee447e9a.jpg</plan>
+            </plans>
+            <price>27291208</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>56.75</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 56.75 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+          </flat>
+          <flat>
             <flat_id>397993</flat_id>
             <apartment>193</apartment>
             <booking>0</booking>
@@ -42857,27 +42754,6 @@
             <area>62.67</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 62.67 кв.м, этаж 3 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>398624</flat_id>
-            <apartment>824</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>12</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-3e85247ddf21f959.jpg</plan>
-            </plans>
-            <price>27327064</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>57.59</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 57.59 кв.м, этаж 12 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>398054</flat_id>
@@ -43030,25 +42906,25 @@
             <description>2-комнатная квартира, 57.9 кв.м, этаж 3 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>398620</flat_id>
-            <apartment>820</apartment>
+            <flat_id>398619</flat_id>
+            <apartment>819</apartment>
             <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>11</floor>
             <room>2</room>
             <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-59ad87aa7a72ad2e.jpg</plan>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-7dc5f7b2a8809ae8.jpg</plan>
             </plans>
-            <price>27535500</price>
+            <price>27461460</price>
             <discounts>
               <discount>
                 <value>15.0</value>
                 <description>Скидка по акции</description>
               </discount>
             </discounts>
-            <area>56.75</area>
+            <area>57.38</area>
             <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 56.75 кв.м, этаж 11 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+            <description>2-комнатная квартира, 57.38 кв.м, этаж 11 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>398155</flat_id>
@@ -43095,6 +42971,27 @@
             <description>2-комнатная квартира, 61.92 кв.м, этаж 7 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
+            <flat_id>398624</flat_id>
+            <apartment>824</apartment>
+            <booking>1</booking>
+            <domrf_id>0</domrf_id>
+            <floor>12</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-3e85247ddf21f959.jpg</plan>
+            </plans>
+            <price>27598076</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>57.59</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 57.59 кв.м, этаж 12 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+          </flat>
+          <flat>
             <flat_id>398294</flat_id>
             <apartment>494</apartment>
             <booking>0</booking>
@@ -43135,27 +43032,6 @@
             <area>57.9</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 57.9 кв.м, этаж 5 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>398625</flat_id>
-            <apartment>825</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>12</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-c3d2e63c87aa6074.jpg</plan>
-            </plans>
-            <price>27606605</price>
-            <discounts>
-              <discount>
-                <value>15.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>56.75</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 56.75 кв.м, этаж 12 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>397856</flat_id>
@@ -43246,7 +43122,7 @@
           <flat>
             <flat_id>398078</flat_id>
             <apartment>278</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>2</room>
@@ -43287,6 +43163,27 @@
             <description>2-комнатная квартира, 58.04 кв.м, этаж 7 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
+            <flat_id>398620</flat_id>
+            <apartment>820</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>11</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-59ad87aa7a72ad2e.jpg</plan>
+            </plans>
+            <price>27809235</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>56.75</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 56.75 кв.м, этаж 11 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+          </flat>
+          <flat>
             <flat_id>398300</flat_id>
             <apartment>500</apartment>
             <booking>0</booking>
@@ -43306,6 +43203,27 @@
             <area>59.21</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 59.21 кв.м, этаж 4 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
+          </flat>
+          <flat>
+            <flat_id>398625</flat_id>
+            <apartment>825</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>12</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-c3d2e63c87aa6074.jpg</plan>
+            </plans>
+            <price>27880340</price>
+            <discounts>
+              <discount>
+                <value>15.0</value>
+                <description>Скидка по акции</description>
+              </discount>
+            </discounts>
+            <area>56.75</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 56.75 кв.м, этаж 12 из 13. ЖК «РЕСПЕКТ» от ГК «ПСК». Рядом метро Лесная, 10 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>398306</flat_id>
@@ -44664,7 +44582,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-b1faa28adb863b4b.jpg</plan>
             </plans>
-            <price>22184368</price>
+            <price>22405600</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -44685,7 +44603,7 @@
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-b1faa28adb863b4b.jpg</plan>
             </plans>
-            <price>22377357</price>
+            <price>22603296</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -44699,14 +44617,14 @@
           <flat>
             <flat_id>425535</flat_id>
             <apartment>66</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>12</floor>
             <room>1</room>
             <plans>
               <plan>https://feedhub.realty/feed-evel/plans/plan-ec61a254fed012c3.jpg</plan>
             </plans>
-            <price>22518569</price>
+            <price>22744508</price>
             <discounts>
               <discount>
                 <value>15.0</value>
@@ -45762,7 +45680,7 @@
           <flat>
             <flat_id>425565</flat_id>
             <apartment>19</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>1</room>
@@ -47170,7 +47088,7 @@
           <flat>
             <flat_id>338924</flat_id>
             <apartment>3</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>2</room>
@@ -47214,7 +47132,7 @@
           <flat>
             <flat_id>338935</flat_id>
             <apartment>14</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -47794,27 +47712,6 @@
             <description>Студия, 21.5 кв.м, этаж 11 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>336414</flat_id>
-            <apartment>617</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>6</floor>
-            <room>0</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-f450679d5f2aa11d.jpg</plan>
-            </plans>
-            <price>6341732</price>
-            <discounts>
-              <discount>
-                <value>10.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>20.6</area>
-            <housing_type>1</housing_type>
-            <description>Студия, 20.6 кв.м, этаж 6 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
-          </flat>
-          <flat>
             <flat_id>336732</flat_id>
             <apartment>1117</apartment>
             <booking>0</booking>
@@ -47977,27 +47874,6 @@
             <description>Студия, 22.3 кв.м, этаж 3 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
           </flat>
           <flat>
-            <flat_id>336855</flat_id>
-            <apartment>1320</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>13</floor>
-            <room>0</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-23da9bd4406acbfe.jpg</plan>
-            </plans>
-            <price>6526885</price>
-            <discounts>
-              <discount>
-                <value>10.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>22.1</area>
-            <housing_type>1</housing_type>
-            <description>Студия, 22.1 кв.м, этаж 13 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
-          </flat>
-          <flat>
             <flat_id>336239</flat_id>
             <apartment>334</apartment>
             <booking>0</booking>
@@ -48143,27 +48019,6 @@
             <area>24.5</area>
             <housing_type>1</housing_type>
             <description>Студия, 24.5 кв.м, этаж 9 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>336338</flat_id>
-            <apartment>505</apartment>
-            <booking>1</booking>
-            <domrf_id>0</domrf_id>
-            <floor>5</floor>
-            <room>0</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-91b0b1ff263a425b.jpg</plan>
-            </plans>
-            <price>6576013</price>
-            <discounts>
-              <discount>
-                <value>10.0</value>
-                <description>Скидка по акции</description>
-              </discount>
-            </discounts>
-            <area>25.1</area>
-            <housing_type>1</housing_type>
-            <description>Студия, 25.1 кв.м, этаж 5 из 13. ЖК «Industrial AVENIR» от ГК «ПСК». Рядом метро Кировский завод, 3 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>336182</flat_id>
@@ -50168,7 +50023,7 @@
           <flat>
             <flat_id>101050</flat_id>
             <apartment>1334</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>13</floor>
             <room>0</room>
@@ -50351,7 +50206,7 @@
           <flat>
             <flat_id>100821</flat_id>
             <apartment>1045</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>10</floor>
             <room>0</room>
@@ -51379,6 +51234,22 @@
             <description>2-комнатная квартира, 72.8 кв.м, этаж 6 из 9. ЖК «BAKUNINA 33, клубный дом» от ГК «ПСК». Рядом метро Площадь Александра Невского, 12 мин пешком.</description>
           </flat>
           <flat>
+            <flat_id>86014</flat_id>
+            <apartment>77</apartment>
+            <booking>0</booking>
+            <domrf_id>0</domrf_id>
+            <floor>7</floor>
+            <room>2</room>
+            <plans>
+              <plan>https://feedhub.realty/feed-evel/plans/plan-17177010f48e5dc4.jpg</plan>
+            </plans>
+            <renovation>без отделки</renovation>
+            <price>40900000</price>
+            <area>75.6</area>
+            <housing_type>0</housing_type>
+            <description>2-комнатная квартира, 75.6 кв.м, этаж 7 из 9. ЖК «BAKUNINA 33, клубный дом» от ГК «ПСК». Рядом метро Площадь Александра Невского, 12 мин пешком.</description>
+          </flat>
+          <flat>
             <flat_id>85989</flat_id>
             <apartment>27</apartment>
             <booking>0</booking>
@@ -51393,22 +51264,6 @@
             <area>68.5</area>
             <housing_type>0</housing_type>
             <description>2-комнатная квартира, 68.5 кв.м, этаж 6 из 9. ЖК «BAKUNINA 33, клубный дом» от ГК «ПСК». Рядом метро Площадь Александра Невского, 12 мин пешком.</description>
-          </flat>
-          <flat>
-            <flat_id>86014</flat_id>
-            <apartment>77</apartment>
-            <booking>0</booking>
-            <domrf_id>0</domrf_id>
-            <floor>7</floor>
-            <room>2</room>
-            <plans>
-              <plan>https://feedhub.realty/feed-evel/plans/plan-17177010f48e5dc4.jpg</plan>
-            </plans>
-            <renovation>без отделки</renovation>
-            <price>41500015</price>
-            <area>75.6</area>
-            <housing_type>0</housing_type>
-            <description>2-комнатная квартира, 75.6 кв.м, этаж 7 из 9. ЖК «BAKUNINA 33, клубный дом» от ГК «ПСК». Рядом метро Площадь Александра Невского, 12 мин пешком.</description>
           </flat>
           <flat>
             <flat_id>85968</flat_id>
@@ -51445,7 +51300,7 @@
           <flat>
             <flat_id>86000</flat_id>
             <apartment>73</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>6</floor>
             <room>2</room>
@@ -51477,7 +51332,7 @@
           <flat>
             <flat_id>85940</flat_id>
             <apartment>89</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>2</room>
@@ -51509,7 +51364,7 @@
           <flat>
             <flat_id>85982</flat_id>
             <apartment>65</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>3</room>
@@ -51653,7 +51508,7 @@
           <flat>
             <flat_id>86023</flat_id>
             <apartment>79</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>4</room>
@@ -51669,7 +51524,7 @@
           <flat>
             <flat_id>86034</flat_id>
             <apartment>83</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>4</room>
@@ -51955,7 +51810,7 @@
           <flat>
             <flat_id>87542</flat_id>
             <apartment>225</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>8</floor>
             <room>3</room>
