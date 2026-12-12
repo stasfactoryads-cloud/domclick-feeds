@@ -2258,7 +2258,7 @@
           <flat>
             <flat_id>451226</flat_id>
             <apartment>246</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>11</floor>
             <room>1</room>
@@ -2803,7 +2803,7 @@
           <flat>
             <flat_id>451289</flat_id>
             <apartment>309</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>7</floor>
             <room>2</room>
@@ -5644,7 +5644,7 @@
           <flat>
             <flat_id>415459</flat_id>
             <apartment>121</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>13</floor>
             <room>0</room>
@@ -8865,7 +8865,7 @@
           <flat>
             <flat_id>415858</flat_id>
             <apartment>26</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>0</room>
@@ -9222,7 +9222,7 @@
           <flat>
             <flat_id>416040</flat_id>
             <apartment>208</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>5</floor>
             <room>1</room>
@@ -13539,7 +13539,7 @@
           <flat>
             <flat_id>432024</flat_id>
             <apartment>217</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>4</room>
@@ -13561,7 +13561,7 @@
           <flat>
             <flat_id>432023</flat_id>
             <apartment>216</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>5</room>
@@ -22652,7 +22652,7 @@
           <flat>
             <flat_id>374894</flat_id>
             <apartment>810</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -24832,7 +24832,7 @@
           <flat>
             <flat_id>401900</flat_id>
             <apartment>338</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>2</room>
@@ -25580,7 +25580,7 @@
           <flat>
             <flat_id>401819</flat_id>
             <apartment>257</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>7</floor>
             <room>3</room>
@@ -27121,7 +27121,7 @@
           <flat>
             <flat_id>401750</flat_id>
             <apartment>188</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>9</floor>
             <room>1</room>
@@ -30844,7 +30844,7 @@
           <flat>
             <flat_id>395088</flat_id>
             <apartment>18</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>0</room>
@@ -39246,7 +39246,7 @@
           <flat>
             <flat_id>146311</flat_id>
             <apartment>230</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>2</room>
@@ -39608,7 +39608,7 @@
           <flat>
             <flat_id>146481</flat_id>
             <apartment>400</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>2</floor>
             <room>3</room>
@@ -41414,7 +41414,7 @@
           <flat>
             <flat_id>398374</flat_id>
             <apartment>574</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>4</floor>
             <room>1</room>
@@ -47132,7 +47132,7 @@
           <flat>
             <flat_id>338935</flat_id>
             <apartment>14</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>3</floor>
             <room>2</room>
@@ -47735,7 +47735,7 @@
           <flat>
             <flat_id>336799</flat_id>
             <apartment>1222</apartment>
-            <booking>0</booking>
+            <booking>1</booking>
             <domrf_id>0</domrf_id>
             <floor>12</floor>
             <room>0</room>
@@ -50206,7 +50206,7 @@
           <flat>
             <flat_id>100821</flat_id>
             <apartment>1045</apartment>
-            <booking>1</booking>
+            <booking>0</booking>
             <domrf_id>0</domrf_id>
             <floor>10</floor>
             <room>0</room>
