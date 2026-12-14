@@ -1,0 +1,98 @@
+[
+  {
+    "id": 44,
+    "address": "г.Санкт-Петербург, Выборгская набережная, дом 61",
+    "coords": "59.980722,30.322641",
+    "completion_year": 2029,
+    "completion_quarter": 2,
+    "project_class": "Премиум"
+  },
+  {
+    "id": 41,
+    "address": "г.Санкт-Петербург, Малый проспект Васильевского острова, д. 60",
+    "coords": "59.939763,30.25347",
+    "completion_year": 2028,
+    "completion_quarter": 3,
+    "project_class": "Бизнес"
+  },
+  {
+    "id": 42,
+    "address": "г.Санкт-Петербург, Васильевский остров, ул. Шкиперский проток, 16-18",
+    "coords": "59.935438,30.220278",
+    "completion_year": 2028,
+    "completion_quarter": 3,
+    "project_class": "Бизнес"
+  },
+  {
+    "id": 45,
+    "address": "г.Санкт-Петербург, ул. Фучика, дом 21",
+    "coords": "59.882212,30.383664",
+    "completion_year": 2028,
+    "completion_quarter": 4,
+    "project_class": "Бизнес"
+  },
+  {
+    "id": 43,
+    "address": "г.Санкт-Петербург, Суздальское шоссе, уч.26",
+    "coords": "60.05634,30.280671",
+    "completion_year": 2028,
+    "completion_quarter": 2,
+    "project_class": "Комфорт"
+  },
+  {
+    "id": 32,
+    "address": "г.Санкт-Петербург, Пулковское шоссе, участок 24",
+    "coords": "59.747475,30.310545",
+    "completion_year": 2025,
+    "completion_quarter": 4,
+    "project_class": "Комфорт"
+  },
+  {
+    "id": 39,
+    "address": "г. Санкт-Петербург, Полюстровский проспект, 87",
+    "coords": "59.987491,30.3591",
+    "completion_year": 2026,
+    "completion_quarter": 1,
+    "project_class": "Комфорт"
+  },
+  {
+    "id": 40,
+    "address": "г.Санкт-Петербург, пр. Стачек, 62, литера А",
+    "coords": "59.881701,30.26488",
+    "completion_year": 2026,
+    "completion_quarter": 3,
+    "project_class": "Комфорт"
+  },
+  {
+    "id": 30,
+    "address": "проспект Бакунина, д. 33, лит.А",
+    "coords": "59.930899,30.385946",
+    "completion_year": 2025,
+    "completion_quarter": 2,
+    "project_class": "Бизнес"
+  },
+  {
+    "id": 22,
+    "address": "набережная реки Карповки, д. 31, лит.А",
+    "coords": "59.970213,30.306256",
+    "completion_year": 2023,
+    "completion_quarter": 4,
+    "project_class": "Премиум"
+  },
+  {
+    "id": 23,
+    "address": "набережная реки Карповки, д. 31",
+    "coords": "59.970108,30.30486",
+    "completion_year": 2023,
+    "completion_quarter": 4,
+    "project_class": "Премиум"
+  },
+  {
+    "id": 2,
+    "address": "Санкт-Петербург, пр. Энергетиков, д. 8, корпус 2, стр.1",
+    "coords": "59.939104,30.433835",
+    "completion_year": 2024,
+    "completion_quarter": 4,
+    "project_class": "Бизнес"
+  }
+]

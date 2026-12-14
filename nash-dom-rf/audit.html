@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка планировок · ГК «ПСК»</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="audit.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html" aria-label="ГК «ПСК», каталог"><img src="brand/psk.svg" alt="ПСК" width="70" height="24"></a>
+      <nav class="tabs" aria-label="Разделы каталога">
+        <a href="index.html#projects">Проекты</a>
+        <a href="index.html#inventory">Лоты и XML</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="inventory" aria-labelledby="audit-title">
+      <header class="inventory-head">
+        <div>
+          <h2 id="audit-title">Проверка планировок</h2>
+          <p id="audit-summary" role="status"></p>
+        </div>
+        <div class="actions"><a class="button" href="plan-audit.json" download>Скачать отчет JSON ↓</a></div>
+      </header>
+      <div class="filters audit-filters">
+        <label>Результат
+          <select id="audit-filter">
+            <option value="all">Все планировки</option>
+            <option value="ok">Проверка пройдена</option>
+            <option value="error">Ошибки</option>
+          </select>
+        </label>
+      </div>
+      <div class="results-count" id="audit-count" role="status"></div>
+      <div id="audit-results" class="project-grid"></div>
+      <div class="pagination" id="audit-pagination" hidden>
+        <button id="audit-prev" type="button" class="button">← Назад</button>
+        <span id="audit-page"></span>
+        <button id="audit-next" type="button" class="button">Далее →</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

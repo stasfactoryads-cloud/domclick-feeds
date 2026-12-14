@@ -1,17 +1,17 @@
-name: Update Domklik feed
+name: Update PSK feeds
 
 on:
   schedule:
-    # Каждый день в 08:00 UTC = 11:00 МСК
-    - cron: '0 8 * * *'
-  workflow_dispatch: # Ручной запуск
+    # 04:00 UTC = 07:00 МСК ежедневно
+    - cron: '0 4 * * *'
+  workflow_dispatch:
 
 concurrency:
-  group: update-domklik-feed
+  group: update-psk-feeds
   cancel-in-progress: false
 
 jobs:
-  update-feed:
+  update-feeds:
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -25,23 +25,25 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Generate feed
-        run: python3 generate_domklik_feed.py
+      - name: Install feed dependencies
+        run: python -m pip install --disable-pip-version-check CairoSVG==2.8.2 Pillow==12.0.0
 
-      - name: Audit feed
-        # Ошибки аудита останавливают запуск, файл в репозитории не меняется
-        run: python3 audit_domklik_feed.py feeds/domklik_feed.xml
+      - name: Generate feeds and plan images
+        env:
+          TZ: Europe/Moscow
+          PUBLIC_BASE_URL: https://raw.githubusercontent.com/stasfactoryads-cloud/domclick-feeds/main/public
+          NASH_DOMRF_BASE_URL: https://raw.githubusercontent.com/stasfactoryads-cloud/domclick-feeds/main/public/nash-dom-rf
+        run: python generate_feeds.py --output public
 
-      - name: Commit and push
+      - name: Commit changed feeds and assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add feeds/domklik_feed.xml
+          git add public/feeds public/images public/index.html public/plan-audit.html
           if git diff --cached --quiet; then
-            echo "Фид не изменился"
+            echo "Фиды не изменились"
             exit 0
           fi
-          COUNT=$(grep -c '<flat>' feeds/domklik_feed.xml || echo "0")
-          git commit -m "Update Domklik feed: ${COUNT} flats $(date -u '+%Y-%m-%d %H:%M UTC')"
-          git pull --rebase -q origin main
-          git push -q origin HEAD:main
+          COUNT=$(find public/feeds -type f -name '*.xml' | wc -l | tr -d ' ')
+          git commit -m "Обновление фидов: ${COUNT} XML, $(date '+%Y-%m-%d %H:%M МСК')"
+          git push origin main

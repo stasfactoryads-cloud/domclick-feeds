@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фиды для наш.дом.рф · ГК «ПСК»</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#" aria-label="ГК «ПСК», начало страницы"><img src="brand/psk.svg" alt="ПСК" width="70" height="24"></a>
+      <nav class="tabs" aria-label="Разделы каталога">
+        <a href="#projects">Проекты</a>
+        <a href="#inventory">Лоты и XML</a>
+        <a href="audit.html">Проверка JPG</a>
+      </nav>
+      <a class="site-link" href="https://psk-info.ru/" target="_blank" rel="noopener">Сайт ПСК ↗</a>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="title">
+      <div class="intro-content">
+        <p class="eyebrow"><span aria-hidden="true"></span> Модуль продаж</p>
+        <h1 id="title">Фиды для<br>наш.дом.рф</h1>
+        <p id="updated" class="updated"></p>
+        <dl class="stats" id="stats"></dl>
+      </div>
+      <a href="#assambleya" class="hero-project" id="hero-project" aria-label="Открыть проект Ассамблея">
+        <img src="covers/assambleya.jpg" alt="">
+        <span class="hero-caption"><span><small>Проект ГК «ПСК»</small><strong>Ассамблея</strong></span><span class="hero-arrow" aria-hidden="true">↗</span></span>
+      </a>
+    </section>
+    <section aria-labelledby="projects">
+      <div class="section-title"><h2 id="projects">Проекты ПСК</h2><p id="project-count"></p></div>
+      <nav class="project-grid" id="project-list" aria-label="Выбор проекта"></nav>
+    </section>
+    <section class="inventory" id="inventory" aria-labelledby="project-title" hidden>
+      <header class="inventory-head">
+        <div>
+          <p class="eyebrow" id="project-coverage"></p>
+          <h2 id="project-title" tabindex="-1"></h2>
+          <p id="address"></p>
+        </div>
+        <div class="actions">
+          <a id="open-xml" class="button" target="_blank" rel="noopener" hidden>Открыть XML ↗</a>
+          <a id="download-xml" class="button primary" download hidden>Скачать XML ↓</a>
+        </div>
+      </header>
+      <details id="sources"><summary>Дома ЕИСЖС и декларации</summary><ul id="source-list"></ul></details>
+      <form class="filters" id="filters" role="search">
+        <label>Номер помещения<input id="query" type="search" placeholder="Например, 118" autocomplete="off"></label>
+        <label>Корпус в API ПСК<select id="building"></select></label>
+        <label>Выгрузка<select id="status">
+          <option value="all">Все лоты</option><option value="in">В фиде</option>
+          <option value="free">Свободные в фиде</option><option value="booked">Бронь в фиде</option>
+          <option value="excluded">Вне фида</option>
+        </select></label>
+        <label>Сортировка<select id="sort"><option value="number">По номеру</option><option value="price">Сначала дешевле</option><option value="area">Сначала меньше площадь</option></select></label>
+      </form>
+      <div class="results-count" id="result-count" role="status"></div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Список помещений">
+        <table>
+          <thead><tr><th scope="col">Помещение</th><th scope="col">Дом ЕИСЖС</th><th scope="col">Подъезд</th><th scope="col">Этаж</th><th scope="col">Площадь</th><th scope="col">Цена</th><th scope="col">Выгрузка</th></tr></thead>
+          <tbody id="lots"></tbody>
+        </table>
+      </div>
+      <p class="empty" id="empty" hidden>Помещения по этим фильтрам не найдены.</p>
+      <div class="pagination" id="pagination" hidden>
+        <button id="prev" type="button" class="button">← Назад</button>
+        <span id="page"></span>
+        <button id="next" type="button" class="button">Далее →</button>
+      </div>
+    </section>
+    <p id="load-error" hidden>Данные каталога пока недоступны. Если сервер запущен впервые, дождитесь подготовки планировок и обновите страницу.</p>
+    <noscript>Для просмотра каталога включите JavaScript.</noscript>
+  </main>
+  <footer class="shell footer">
+    <span>ГК «ПСК»</span>
+    <a href="https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/flats.json" target="_blank" rel="noopener">Источник лотов ↗</a>
+  </footer>
+  <dialog id="plan-dialog" aria-labelledby="plan-title">
+    <div class="dialog-head"><h2 id="plan-title"></h2><form method="dialog"><button class="button" type="submit">Закрыть</button></form></div>
+    <img id="plan-image" alt="Планировка помещения">
+    <p id="plan-error" hidden>Изображение недоступно.</p>
+    <a id="plan-source" target="_blank" rel="noopener">Открыть планировку в источнике ↗</a>
+  </dialog>
+</body>
+</html>

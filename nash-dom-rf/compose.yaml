@@ -1,0 +1,17 @@
+name: psk-domrf
+
+services:
+  catalog:
+    build: .
+    ports:
+      - "${PSK_BIND_IP:-127.0.0.1}:${PSK_PORT:-3419}:8080"
+    environment:
+      PUBLIC_BASE_URL: "${PSK_PUBLIC_BASE_URL:-http://localhost:${PSK_PORT:-3419}}"
+      REFRESH_SECONDS: "${PSK_REFRESH_SECONDS:-3600}"
+      RETRY_SECONDS: "${PSK_RETRY_SECONDS:-300}"
+    volumes:
+      - catalog-data:/data
+    restart: unless-stopped
+
+volumes:
+  catalog-data:

@@ -2,3 +2,4 @@
 !feeds/*.xml
 __pycache__/
 venv/
+nash-dom-rf/seed.zip

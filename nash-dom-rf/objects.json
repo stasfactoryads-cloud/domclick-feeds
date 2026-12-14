@@ -1,0 +1,444 @@
+{
+  "projects": [
+    {
+      "id": 44,
+      "key": "akvatoriya",
+      "name": "Акватория"
+    },
+    {
+      "id": 41,
+      "key": "assambleya",
+      "name": "Ассамблея"
+    },
+    {
+      "id": 42,
+      "key": "galernaya-gavan",
+      "name": "Галерная гавань"
+    },
+    {
+      "id": 45,
+      "key": "optimist",
+      "name": "Оптимист"
+    },
+    {
+      "id": 43,
+      "key": "sezony",
+      "name": "Сезоны"
+    },
+    {
+      "id": 32,
+      "key": "plus-pulkovsky",
+      "name": "PLUS Пулковский"
+    },
+    {
+      "id": 39,
+      "key": "respect",
+      "name": "Респект"
+    },
+    {
+      "id": 40,
+      "key": "industrial-avenir",
+      "name": "Индастриал Авенир"
+    },
+    {
+      "id": 2,
+      "key": "ladozhsky-avenir",
+      "name": "Ладожский Авенир"
+    },
+    {
+      "id": 30,
+      "key": "bakunina-33",
+      "name": "BAKUNINA 33"
+    },
+    {
+      "id": 22,
+      "key": "severnaya-korona",
+      "name": "Северная корона"
+    },
+    {
+      "id": 23,
+      "key": "korona-apart",
+      "name": "Северная корона · апартаменты"
+    }
+  ],
+  "objects": [
+    {
+      "project": 44,
+      "id": 70325,
+      "buildings": [
+        "1"
+      ],
+      "declaration": "78-002184",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_78-002184_%D0%96%D0%9A_%D0%90%D0%BA%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%BE%D1%82_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70325",
+      "registry_source": "https://dominants.pro/objekty/akvatoriia-sankt-peterburg/"
+    },
+    {
+      "project": 44,
+      "id": 74058,
+      "buildings": [
+        "2"
+      ],
+      "declaration": "78-002226",
+      "date": "21.10.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%90%D0%BA%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F_78-002226_%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B0%D0%B1._%D0%B4._61_%D0%90_%D0%BE%D1%82_21.10.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/74058",
+      "registry_source": "https://dominants.pro/objekty/akvatoriia-sankt-peterburg/"
+    },
+    {
+      "project": 41,
+      "id": 65596,
+      "buildings": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "declaration": "78-002130",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_78-002130_%D0%96%D0%9A_%D0%90%D1%81%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D0%B5%D1%8F__%D0%9C%D0%B0%D0%BB%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%92.%D0%9E.__60%D0%90_%D0%BE%D1%82__Amcw36p.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/65596",
+      "registry_source": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/65596"
+    },
+    {
+      "project": 42,
+      "id": 68534,
+      "buildings": [
+        "1",
+        "3",
+        "5"
+      ],
+      "declaration": "78-002158",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_78-002158_%D0%96%D0%9A_%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%B3%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C_1_%D1%8D%D1%82%D0%B0%D0%BF_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/68534",
+      "registry_source": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/68534"
+    },
+    {
+      "project": 45,
+      "id": 73053,
+      "buildings": [
+        "1"
+      ],
+      "declaration": "78-002203",
+      "date": "06.08.2026",
+      "pdf": "https://optimist.psk-info.ru/data/docs/proektnaya_deklaraciya.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73053",
+      "registry_source": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73053"
+    },
+    {
+      "project": 43,
+      "id": 69459,
+      "buildings": [
+        "611"
+      ],
+      "declaration": "78-002172",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002172_%D0%96%D0%9A_%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%D1%8B._%D0%A1%D1%83%D0%B7%D0%B4%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B5_%D1%88%D0%BE%D1%81%D1%81%D0%B5_%D1%83%D1%87._26_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69459",
+      "registry_source": "https://dominants.pro/objekty/zhk-sezony-sankt-peterburg/"
+    },
+    {
+      "project": 43,
+      "id": 69460,
+      "buildings": [
+        "621"
+      ],
+      "declaration": "78-002172",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002172_%D0%96%D0%9A_%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%D1%8B._%D0%A1%D1%83%D0%B7%D0%B4%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B5_%D1%88%D0%BE%D1%81%D1%81%D0%B5_%D1%83%D1%87._26_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69460",
+      "registry_source": "https://dominants.pro/objekty/zhk-sezony-sankt-peterburg/"
+    },
+    {
+      "project": 43,
+      "id": 69461,
+      "buildings": [
+        "622"
+      ],
+      "declaration": "78-002172",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002172_%D0%96%D0%9A_%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%D1%8B._%D0%A1%D1%83%D0%B7%D0%B4%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B5_%D1%88%D0%BE%D1%81%D1%81%D0%B5_%D1%83%D1%87._26_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69461",
+      "registry_source": "https://dominants.pro/objekty/zhk-sezony-sankt-peterburg/"
+    },
+    {
+      "project": 43,
+      "id": 69462,
+      "buildings": [
+        "631"
+      ],
+      "declaration": "78-002172",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002172_%D0%96%D0%9A_%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%D1%8B._%D0%A1%D1%83%D0%B7%D0%B4%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B5_%D1%88%D0%BE%D1%81%D1%81%D0%B5_%D1%83%D1%87._26_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69462",
+      "registry_source": "https://dominants.pro/objekty/zhk-sezony-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 67758,
+      "buildings": [
+        "9"
+      ],
+      "declaration": "78-002153",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%9F%D0%BB%D1%8E%D1%81_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_5_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_9-14_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67758",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 67759,
+      "buildings": [
+        "10"
+      ],
+      "declaration": "78-002153",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%9F%D0%BB%D1%8E%D1%81_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_5_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_9-14_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67759",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 67760,
+      "buildings": [
+        "11"
+      ],
+      "declaration": "78-002153",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%9F%D0%BB%D1%8E%D1%81_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_5_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_9-14_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67760",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 67761,
+      "buildings": [
+        "12"
+      ],
+      "declaration": "78-002153",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%9F%D0%BB%D1%8E%D1%81_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_5_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_9-14_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67761",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 67762,
+      "buildings": [
+        "13"
+      ],
+      "declaration": "78-002153",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%9F%D0%BB%D1%8E%D1%81_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_5_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_9-14_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67762",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 67763,
+      "buildings": [
+        "14"
+      ],
+      "declaration": "78-002153",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%9F%D0%BB%D1%8E%D1%81_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_5_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_9-14_04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67763",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 54379,
+      "buildings": [
+        "1"
+      ],
+      "declaration": "78-002013",
+      "date": "06.02.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_Plus_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_1_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_1_2_3_%D0%BE%D1%82__06.02.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/54379",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 54380,
+      "buildings": [
+        "2"
+      ],
+      "declaration": "78-002013",
+      "date": "06.02.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_Plus_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_1_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_1_2_3_%D0%BE%D1%82__06.02.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/54380",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 54381,
+      "buildings": [
+        "3"
+      ],
+      "declaration": "78-002013",
+      "date": "06.02.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_Plus_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_1_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_1_2_3_%D0%BE%D1%82__06.02.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/54381",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 61553,
+      "buildings": [
+        "4"
+      ],
+      "declaration": "78-002084",
+      "date": "16.04.2025",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D0%94_78-002016_Plus_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_4_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_4_5_6_7__8_%D0%BE%D1%82_16.04.2025_%D0%BE%D1%82%D1%87_Wfy63qv.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61553",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 61554,
+      "buildings": [
+        "5"
+      ],
+      "declaration": "78-002084",
+      "date": "16.04.2025",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D0%94_78-002016_Plus_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_4_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_4_5_6_7__8_%D0%BE%D1%82_16.04.2025_%D0%BE%D1%82%D1%87_Wfy63qv.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61554",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 61555,
+      "buildings": [
+        "6"
+      ],
+      "declaration": "78-002084",
+      "date": "16.04.2025",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D0%94_78-002016_Plus_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_4_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_4_5_6_7__8_%D0%BE%D1%82_16.04.2025_%D0%BE%D1%82%D1%87_Wfy63qv.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61555",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 61556,
+      "buildings": [
+        "7"
+      ],
+      "declaration": "78-002084",
+      "date": "16.04.2025",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D0%94_78-002016_Plus_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_4_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_4_5_6_7__8_%D0%BE%D1%82_16.04.2025_%D0%BE%D1%82%D1%87_Wfy63qv.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61556",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 32,
+      "id": 61557,
+      "buildings": [
+        "8"
+      ],
+      "declaration": "78-002084",
+      "date": "16.04.2025",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D0%94_78-002016_Plus_%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_4_%D1%8D%D1%82%D0%B0%D0%BF__%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0_4_5_6_7__8_%D0%BE%D1%82_16.04.2025_%D0%BE%D1%82%D1%87_Wfy63qv.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61557",
+      "registry_source": "https://dominants.pro/objekty/zhk-plius-pulkovskii-sankt-peterburg/"
+    },
+    {
+      "project": 39,
+      "id": 56396,
+      "buildings": [
+        "1"
+      ],
+      "declaration": "78-002039",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002039_%D0%96%D0%9A_%D0%A0%D0%B5%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9F%D0%BE%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80._04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56396",
+      "registry_source": "https://novogis.ru/sankt-peterburg/zhk/respekt"
+    },
+    {
+      "project": 39,
+      "id": 56397,
+      "buildings": [
+        "2"
+      ],
+      "declaration": "78-002039",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002039_%D0%96%D0%9A_%D0%A0%D0%B5%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9F%D0%BE%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80._04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56397",
+      "registry_source": "https://novogis.ru/sankt-peterburg/zhk/respekt"
+    },
+    {
+      "project": 39,
+      "id": 56398,
+      "buildings": [
+        "3"
+      ],
+      "declaration": "78-002039",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002039_%D0%96%D0%9A_%D0%A0%D0%B5%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9F%D0%BE%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80._04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56398",
+      "registry_source": "https://novogis.ru/sankt-peterburg/zhk/respekt"
+    },
+    {
+      "project": 39,
+      "id": 56399,
+      "buildings": [
+        "4"
+      ],
+      "declaration": "78-002039",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002039_%D0%96%D0%9A_%D0%A0%D0%B5%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9F%D0%BE%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80._04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56399",
+      "registry_source": "https://novogis.ru/sankt-peterburg/zhk/respekt"
+    },
+    {
+      "project": 39,
+      "id": 56400,
+      "buildings": [
+        "5"
+      ],
+      "declaration": "78-002039",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F__78-002039_%D0%96%D0%9A_%D0%A0%D0%B5%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9F%D0%BE%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80._04.06.2026.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56400",
+      "registry_source": "https://novogis.ru/sankt-peterburg/zhk/respekt"
+    },
+    {
+      "project": 39,
+      "id": 62071,
+      "buildings": [
+        "6"
+      ],
+      "declaration": "78-002089",
+      "date": "09.12.2025",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D0%94_%D0%96%D0%9A_Respect.%D0%A3%D1%87._2.__09.12.25.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/62071",
+      "registry_source": "https://novogis.ru/sankt-peterburg/zhk/respect"
+    },
+    {
+      "project": 40,
+      "id": 61699,
+      "buildings": [
+        "1"
+      ],
+      "declaration": "78-002085",
+      "date": "04.06.2026",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%98%D0%BD%D0%B4%D0%B0%D1%81%D1%82%D1%80%D0%B8%D0%B0%D0%BB_%D0%90%D0%B2%D0%B5%D0%BD%D0%B8%D1%80_78-002085_%D0%BF%D1%80._%D0%A1%D1%82%D0%B0%D1%87%D0%B5%D0%BA_%D0%B4._62_%D0%BB%D0%B8%D1%82._%D0%90__Be0oID1.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61699",
+      "registry_source": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61699"
+    },
+    {
+      "project": 2,
+      "id": 45327,
+      "buildings": [
+        "1"
+      ],
+      "declaration": "78-001832",
+      "date": "05.12.2024",
+      "pdf": "https://storage.yandexcloud.net/psk-media/media/documents/file/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F_78-001832_Ladozhsky_Avenir_%D0%BE%D1%82_05_12_2024.pdf",
+      "portal": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/45327",
+      "registry_source": "https://apartmint.ru/zhk/ladozhsky-avenir/"
+    }
+  ]
+}

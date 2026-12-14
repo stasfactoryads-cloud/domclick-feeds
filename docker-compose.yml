@@ -1,0 +1,40 @@
+name: fid-domklik-2468
+
+services:
+  feed-generator:
+    build: .
+    restart: unless-stopped
+    environment:
+      TZ: Europe/Moscow
+      OUTPUT_DIR: /data
+      RETRY_DELAY_SECONDS: 900
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://feed-host.invalid}
+      # Это публичный URL через общий Nginx, а не имя Docker-контейнера.
+      NASH_DOMRF_BASE_URL: ${NASH_DOMRF_BASE_URL:-http://feed-host.invalid/nash-dom-rf}
+    volumes:
+      - ./public:/data
+
+  catalog:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    depends_on:
+      - feed-generator
+      - nash-dom-rf
+    ports:
+      - "${PSK_PORT:-2468}:80"
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+
+  nash-dom-rf:
+    build: ./nash-dom-rf
+    restart: unless-stopped
+    environment:
+      PUBLIC_BASE_URL: ${NASH_PUBLIC_BASE_URL:-http://feed-host.invalid/nash-dom-rf}
+      REFRESH_SECONDS: ${NASH_REFRESH_SECONDS:-3600}
+      RETRY_SECONDS: ${NASH_RETRY_SECONDS:-300}
+    volumes:
+      - nash-domrf-data:/data
+
+volumes:
+  nash-domrf-data:
