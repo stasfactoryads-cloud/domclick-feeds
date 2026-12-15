@@ -82,6 +82,19 @@ def audit_jpeg(path: Path) -> tuple[bool, str, tuple[int, int] | None]:
             extrema = rgb.getextrema()
             if all(lo == hi for lo, hi in extrema):
                 return False, "изображение полностью одноцветное", image.size
+            # The marketplace preview must have a white canvas. Check small
+            # patches in all four corners, not a single pixel, so a stray
+            # antialiased edge cannot hide a black/transparent background.
+            patch = max(4, min(image.width, image.height) // 80)
+            corners = (
+                (0, 0, patch, patch),
+                (image.width - patch, 0, image.width, patch),
+                (0, image.height - patch, patch, image.height),
+                (image.width - patch, image.height - patch, image.width, image.height),
+            )
+            corner_means = [ImageStat.Stat(rgb.crop(box)).mean for box in corners]
+            if any(min(mean) < 238 for mean in corner_means):
+                return False, "фон по углам не белый", image.size
             # Reject a blank-looking render while allowing white architectural plans.
             gray = rgb.convert("L")
             stat = ImageStat.Stat(gray)
@@ -130,7 +143,13 @@ def convert_svg(source_url: str, target: Path) -> tuple[bool, str, tuple[int, in
             # Keep CairoSVG from loading external resources embedded in the SVG.
             png = cairosvg.svg2png(bytestring=svg, unsafe=False, **options)
             with Image.open(BytesIO(png)) as image:
-                image.convert("RGB").save(temp, "JPEG", quality=92, optimize=True)
+                # CairoSVG preserves SVG transparency. RGB conversion alone
+                # turns transparent pixels black, so flatten explicitly onto
+                # an opaque white canvas before writing JPEG.
+                rgba = image.convert("RGBA")
+                white = Image.new("RGBA", rgba.size, (255, 255, 255, 255))
+                white.alpha_composite(rgba)
+                white.convert("RGB").save(temp, "JPEG", quality=92, optimize=True)
         else:
             renderer = shutil.which("rsvg-convert")
             converter = shutil.which("magick") or shutil.which("convert")

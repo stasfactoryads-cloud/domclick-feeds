@@ -264,7 +264,8 @@ def prepare_plan_urls(flats, output_dir, public_base_url):
     report = output_dir / "plan-audit.html"
     write_report(audit_rows, report)
     print(f"Аудит планировок: {sum(row['ok'] for row in audit_rows)}/{len(audit_rows)} успешно; JPG переиспользовано: {reused}, создано заново: {converted}; отчет {report}")
-    return result
+    audit_ok = all(row["ok"] for row in audit_rows)
+    return result, audit_ok
 
 
 def description(flat, project, project_record=None):
@@ -625,7 +626,10 @@ def main():
         "free": sum(1 for flat in inventory if is_free(flat)),
         "booked": sum(1 for flat in inventory if is_booked(flat)),
     }
-    plan_urls = prepare_plan_urls(all_selected, args.output, args.public_base_url)
+    plan_urls, plans_passed = prepare_plan_urls(all_selected, args.output, args.public_base_url)
+    if not plans_passed:
+        print("Предрелизный аудит планировок не пройден: XML-фиды не публикуются", file=sys.stderr)
+        return 3
     for project in PROJECTS:
         selected = selected_by_project[project["key"]]
         if not selected:
